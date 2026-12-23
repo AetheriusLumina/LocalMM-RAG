@@ -60,7 +60,7 @@ jobs:
       - name: Apply the project overlay and use the upstream lockfile
         run: |
           cp -a project/deploy/dify/frontend-overlay/web/. dify/web/
-          docker run --rm --user 0 --entrypoint sh -v "$PWD/dify:/workspace" -w /workspace langgenius/dify-web:1.17.1 -ec 'NODE_ENV=development corepack pnpm install --frozen-lockfile'
+          docker run --rm --user 0 --entrypoint sh -v "$PWD/dify:/workspace" -w /workspace langgenius/dify-web:1.17.1 -ec 'VP_GIT_HOOKS=0 HUSKY=0 NODE_ENV=development corepack pnpm install --frozen-lockfile'
       - name: Run chat, rendering and composer regression tests
         run: |
           docker run --rm --user 0 --entrypoint sh -e NODE_ENV=test -v "$PWD/dify:/workspace" -w /workspace/web langgenius/dify-web:1.17.1 -ec '/workspace/node_modules/.bin/vp test run --project unit --maxWorkers=2 app/components/localmm-chat app/components/base/chat/chat/__tests__ app/components/base/chat/chat/chat-input-area/__tests__ app/components/base/chat/chat/answer/__tests__ app/components/base/markdown/__tests__/streamdown-wrapper.spec.tsx'

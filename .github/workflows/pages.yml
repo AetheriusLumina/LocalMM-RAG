@@ -1,0 +1,46 @@
+name: Publish guide and results
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/pages.yml'
+      - 'tools/release/**'
+      - 'docs/usage/**'
+      - 'docs/architecture/**'
+      - 'benchmarks/learner-v1/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.repository == 'AetheriusLumina/LocalMM-RAG' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Check approved files and export only the public pages
+        run: |
+          python3 -I -B tools/release/build_candidate.py --output "$RUNNER_TEMP/reviewed"
+          python3 -I -B "$RUNNER_TEMP/reviewed/tools/release/build_pages.py" "$RUNNER_TEMP/site"
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ runner.temp }}/site
+  deploy:
+    needs: build
+    permissions:
+      pages: write
+      id-token: write
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment

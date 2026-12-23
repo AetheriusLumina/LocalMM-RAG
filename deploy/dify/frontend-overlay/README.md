@@ -9,14 +9,14 @@
 布局参考了 ChatGPT 的对话输入栏、Gemini 的附件入口、WorkBuddy 将工作资料放在手边的工作台，以及 Apple 对侧栏层级和窄屏布局的处理。[ChatGPT 更新说明](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) · [Gemini 对话与文件](https://support.google.com/gemini/answer/13275745) · [腾讯 WorkBuddy](https://copilot.tencent.com/work/) · [Apple 侧栏指南](https://developer.apple.com/design/human-interface-guidelines/sidebars)
 
 - Dify 源码提交：`8387590ace4a094de812b7847fc6a4c3a27cd52b`。
-- 基础运行/构建镜像：`langgenius/dify-web:1.17.1`；原机镜像ID `sha256:6353fe8e04481aaef873ef7317507bfa9ac862572118fd037563a71bff9f4d08`。源码提交与发布标签分别记录，不据此推断完全相等。
+- 基础运行/构建镜像：`langgenius/dify-web:1.17.1`；公开镜像摘要 `sha256:6353fe8e04481aaef873ef7317507bfa9ac862572118fd037563a71bff9f4d08`。源码提交与发布标签分别记录，不据此推断完全相等。
 - 实际构建 Node24.20.0、pnpm12.3.4、Next16.3.4；沿用上游锁文件，不向系统或原Python环境安装依赖。
 - 上游文件和版权信息见 [UPSTREAM_LICENSE](UPSTREAM_LICENSE)。本目录的 Dify 衍生文件沿用上游许可。项目自写部分依照 [MIT 许可](../../../LICENSE) 分发，范围见[第三方说明](../../../docs/release/THIRD_PARTY.md)。
 - 124 版网页构建和覆盖文件摘要见 [BUILD_FINGERPRINTS.json](BUILD_FINGERPRINTS.json)。Dify 基础镜像和依赖由你在本机准备。部署前设置 [个人账号配对文件](../../../docs/usage/WINDOWS_QUICKSTART.md#配对本机资料目录)，并保持前后端版本一致。
 
 ## 在独立源码副本构建
 
-在 LocalMM-RAG 仓库根打开 PowerShell。下面的命令创建独立 Dify 源码副本和缓存。容器中的 Corepack 按上游锁使用 pnpm 12.3.4，构建产物由 Linux 打包以保留依赖符号链接。
+在 LocalMM-RAG 仓库根打开 PowerShell。下面的命令创建独立 Dify 源码副本和缓存。容器中的 Corepack 按上游锁使用 pnpm 12.3.4，构建产物由 Linux 打包以保留依赖符号链接。构建容器无需提交代码，安装时只在容器内关闭 Git 钩子安装，保留前端开发依赖和各工作包的构建步骤。
 
 ```powershell
 $overlay = (Resolve-Path .\deploy\dify\frontend-overlay).Path
@@ -33,7 +33,7 @@ $builder = @('run', '--rm', '--user', '0', '--entrypoint', '/bin/sh',
   '--mount', "type=bind,source=$pnpmCache,target=/pnpm-store",
   '-e', 'COREPACK_HOME=/pnpm-store/corepack', '-e', 'NEXT_TELEMETRY_DISABLED=1',
   '-e', 'NODE_OPTIONS=--max-old-space-size=4096')
-docker @builder -w /workspace langgenius/dify-web:1.17.1 -lc 'NODE_ENV=development corepack pnpm install --frozen-lockfile --store-dir /pnpm-store/store'
+docker @builder -w /workspace langgenius/dify-web:1.17.1 -lc 'VP_GIT_HOOKS=0 HUSKY=0 NODE_ENV=development corepack pnpm install --frozen-lockfile --store-dir /pnpm-store/store'
 if ($LASTEXITCODE -ne 0) { throw 'Frontend dependency installation failed' }
 docker @builder -w /workspace/web langgenius/dify-web:1.17.1 -lc 'corepack pnpm exec next build && tar -C /workspace -cf /workspace/context.tar Dockerfile.overlay web/.next/standalone web/.next/static web/public'
 if ($LASTEXITCODE -ne 0) { throw 'Frontend build failed' }

@@ -1,6 +1,7 @@
 # LocalMM-RAG V4 preview source and reviewed public artifacts.
 .gitattributes
 .github/workflows/check-candidate.yml
+.github/workflows/pages.yml
 .gitignore
 LICENSE
 README.md
@@ -481,5 +482,6 @@ tools/providers/__init__.py
 tools/providers/mineru_http.py
 tools/release/RELEASE_FILES.txt
 tools/release/build_candidate.py
+tools/release/build_pages.py
 tools/tests/ingest_cli_runner.py
 tools/validate_book.py

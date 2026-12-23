@@ -442,6 +442,7 @@
 | 文件 | 用途 | 可从这里读起 |
 | --- | --- | --- |
 | [`check-candidate.yml`](../.github/workflows/check-candidate.yml) | 自动检查可导出的内容与测试 | — |
+| [`pages.yml`](../.github/workflows/pages.yml) | 从主分支提取公开演示文件，更新在线教程和实验查询页 | — |
 
 **`examples/`**
 
@@ -516,6 +517,7 @@
 | 文件 | 用途 | 可从这里读起 |
 | --- | --- | --- |
 | [`build_candidate.py`](../tools/release/build_candidate.py) | 按审核清单生成干净副本并逐项核对 | `release_entries`、`build` |
+| [`build_pages.py`](../tools/release/build_pages.py) | 把离线导览、实验记录和机制图整理成静态网页，只收录指定文件 | `render`、`build` |
 
 **`tools/tests/`**
 

@@ -1,6 +1,6 @@
 # 跟着实拍学一遍
 
-[项目首页](../README.md) · [可翻页的离线导览](usage/tour.html) · [所有练习文件](../examples/weather-station/README.md) · [第一次搭建](usage/WINDOWS_QUICKSTART.md)
+[项目首页](../README.md) · [在线翻页](https://aetheriuslumina.github.io/LocalMM-RAG/) · [离线导览文件](usage/tour.html) · [所有练习文件](../examples/weather-station/README.md) · [第一次搭建](usage/WINDOWS_QUICKSTART.md)
 
 以下是 **V4 124e 真实网页**，在本机用独立账号和自写资料操作。部分图片只截取按钮所在的窗口区域。整页使用不同主题，文字和模型回复来自实际操作。
 

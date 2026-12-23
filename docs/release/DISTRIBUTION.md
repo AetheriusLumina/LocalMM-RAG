@@ -24,6 +24,12 @@ Windows 日常启动器收录通用 PowerShell 脚本、配置样例和脱敏实
 - [实拍教程](../START_HERE.md)展示 124e 新页面。早期界面在历史记录中按原版本保留，用来说明功能演进。
 - 略去生成已收录内容的一次性脚本、开发机专用桥接服务和重复构建目录。没有把失效的题册、定向补丁或所有历史版本堆进主程序。命令示例使用独立示范目录。
 
+## 在线展示了哪些文件
+
+[使用教程](https://aetheriuslumina.github.io/LocalMM-RAG/)和[实验查询](https://aetheriuslumina.github.io/LocalMM-RAG/results/)可直接浏览。GitHub Pages 仅接收六个静态页面、十三张操作截图和两张矢量图。问答服务、模型和用户资料均不在站点运行。筛选和文件比对在浏览器内完成。
+
+[发布流程](../../.github/workflows/pages.yml)先核对公开清单，再运行[网页生成工具](../../tools/release/build_pages.py)。在仓库根目录执行 `python -I -B tools/release/build_pages.py ../localmm-preview`，可在一个新目录中生成同样的网页。打开其中的 `index.html` 查看。在线展示复用离线页的数据，源码与文档链接指向 GitHub。
+
 ## 如何复核交付物
 
 在开发仓库执行以下命令，用新目录承接交付。复核命令从开发仓库读取已审清单，逐文件与候选目录比较，也会检查多余文件及清单内容。

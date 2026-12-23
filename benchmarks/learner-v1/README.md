@@ -1,12 +1,12 @@
 # 用两本天气学教材检验学习助手
 
-**最新工程复测**　[124 版逐项结果](ENGINEERING-124.md) · [浏览器版](results-124.html)。问答评测保留 123 版的唯一一次整卷结果。
+**最新工程复测**　[124 版逐项结果](ENGINEERING-124.md) · [浏览器版](https://aetheriuslumina.github.io/LocalMM-RAG/checks/)。问答评测保留 123 版的唯一一次整卷结果。
 
-[两本教材与复算](run-123/README.md) · [逐轮原问、结果与遗漏](run-123/results.md) · [筛选 200 轮](run-123/index.html) · [123 版原始概览](results-123.html)
+[两本教材与复算](run-123/README.md) · [逐轮原问、结果与遗漏](run-123/results.md) · [筛选 200 轮](https://aetheriuslumina.github.io/LocalMM-RAG/results/) · [123 版原始概览](https://aetheriuslumina.github.io/LocalMM-RAG/summary/)
 
 [123 版唯一正式卷](FINAL-123.md)　完整正确 189/200，平均 31.046 秒，P90 50.326 秒。九维未全部达标。[27 项工程检查](ENGINEERING-123.md)另计。
 
-[打开题册](index.html) · [两批本地实测](PILOT.md) · [联机答题与复测](JOINT.md) · [复算指标](score.py) · [九项指标和分母](METRICS.md) · [各批次交付状态](OUTCOMES.md) · [真实多轮计时与失败](SESSIONS.md) · [开发记录](LOG.md) · [27 项软件操作](operations.md)
+[打开题册](https://aetheriuslumina.github.io/LocalMM-RAG/questions/) · [两批本地实测](PILOT.md) · [联机答题与复测](JOINT.md) · [复算指标](score.py) · [九项指标和分母](METRICS.md) · [各批次交付状态](OUTCOMES.md) · [真实多轮计时与失败](SESSIONS.md) · [开发记录](LOG.md) · [27 项软件操作](operations.md)
 
 ## 以下是开发阶段的历史结果
 

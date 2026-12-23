@@ -4,24 +4,28 @@
 
 我用 AI 辅助编程（Vibe Coding），把**选资料、看图提问、追问、回查原文和下次复习**做进同一个网页。下面是能在我电脑上运行的 Windows 个人项目，展示 V4 的 124e 工程版本。可以先看实拍，读文档和示例不需要装模型。
 
-**本页直达**　[软件实拍](#demo)　·　[展开操作教程](#walkthrough)　·　[查看实验结果](#results)　·　[算法与工作流](#flow)　·　[开发环境](#stack)　·　[完整目录](#files)
+**直接体验**　[跟着 13 张实拍学操作 →](https://aetheriuslumina.github.io/LocalMM-RAG/)　·　[查询 200 轮实验结果 →](https://aetheriuslumina.github.io/LocalMM-RAG/results/)
 
-## 从你关心的问题开始
+两个页面都能在浏览器里直接打开，无需下载或登录。可以翻看真实操作、筛选问题、查看答复和用时。想上传自己的教材并提问，请先看[运行准备](#setup)。
 
-| 你想先看什么 | 直接打开 |
-| --- | --- |
-| **01　这个产品有什么用，作者具体做了什么？** | [产品实拍与解读](#demo) · [给读者和招聘方的一页介绍](docs/PROJECT.md) |
-| **02　软件怎么运行，代码在哪里？** | [技术架构图](#flow) · [网页源码](deploy/dify/frontend-overlay/web/app/components/localmm-chat) · [Dify 工作流](deploy/dify/library-v4/chatflow-8770.yml) · [问答后端](src/localmm_rag/engine.py) · [教学 Skill](src/localmm_rag/skills/guide-textbook-study/SKILL.md) · [启动器](deploy/windows/launcher/README.md) |
-| **03　第一次用，从哪里点起？** | [本页展开](#walkthrough) · [图文手册](docs/START_HERE.md) · [原创练习文件](examples/weather-station/README.md) · [离线看图导览](docs/usage/tour.html) |
-| **04　想自己搭建，或者只改一个功能？** | [Windows 从准备到启动](docs/usage/WINDOWS_QUICKSTART.md) · [模型版本](deploy/windows/models.lock.json) · [依赖](requirements/README.md) · [目录、函数与修改示例](docs/DEVELOPMENT.md) · [不用模型试改教学方式](examples/first_change.py) |
-| **05　用了哪两本书，学生是怎么问的？** | [教材核验与附件说明](benchmarks/learner-v1/run-123/README.md) · [全部原问与每轮选书](benchmarks/learner-v1/run-123/results.md#全部原问) · [为什么这样出题](benchmarks/learner-v1/README.md) |
-| **06　答得准吗，等多久，哪些题没答好？** | [本页结果](#results) · [九维详表](benchmarks/learner-v1/FINAL-123.md) · [逐轮结果与错题](benchmarks/learner-v1/run-123/results.md#先看-11-轮没有完整答对的地方) · [复算程序](benchmarks/learner-v1/run-123/verify.py) · [27 项软件操作](benchmarks/learner-v1/ENGINEERING-124.md) |
-| **07　作者怎样跟 AI 一起把它做出来？** | [从第一版到 V4 的开发手记](docs/JOURNEY.md) · [逐版试错记录](benchmarks/learner-v1/LOG.md) · [后续计划](docs/ROADMAP.md) |
+<a id="guide"></a>
 
-> 实拍教程、九维结果和错题都能在下方直接展开。想逐题搜索、切换筛选或使用键盘翻页，请在仓库页点 **Code → Download ZIP**，解压后双击 [看图导览](docs/usage/tour.html)、[运行机制](docs/architecture/index.html) 或 [逐轮查阅](benchmarks/learner-v1/run-123/index.html)。这三个页面可以离线使用。
+## 阅读导航
+
+| 本页目录 | 想了解什么 | 延伸阅读 |
+| --- | --- | --- |
+| [01　产品实拍](#demo) | 它能怎样帮我读书？作者做了什么？ | [给读者与招聘方的一页介绍](docs/PROJECT.md) |
+| [02　使用教程](#walkthrough) | 怎么导入、追问、查原文和复习？ | [在线翻页](https://aetheriuslumina.github.io/LocalMM-RAG/) · [图文手册](docs/START_HERE.md) · [原创练习](examples/weather-station/README.md) |
+| [03　实验结果](#results) | 答对多少？等多久？哪些题没答好？ | [逐轮查询](https://aetheriuslumina.github.io/LocalMM-RAG/results/) · [九维详表](benchmarks/learner-v1/FINAL-123.md) · [27 项操作](https://aetheriuslumina.github.io/LocalMM-RAG/checks/) |
+| [04　运行机制](#flow) | 怎样找依据？Qwen 和 Codex 如何分工？ | [展开机制图](https://aetheriuslumina.github.io/LocalMM-RAG/workflow/) · [问答代码](src/localmm_rag/engine.py) · [教学指令](src/localmm_rag/skills/guide-textbook-study/SKILL.md) |
+| [05　运行准备](#setup) | 需要准备什么？怎么启动？ | [Windows 搭建](docs/usage/WINDOWS_QUICKSTART.md) · [启动器](deploy/windows/launcher/README.md) |
+| [06　开发环境](#stack) | 用了哪些模型和软件版本？ | [模型版本](deploy/windows/models.lock.json) · [依赖](requirements/README.md) · [修改示例](examples/first_change.py) |
+| [07　开发经历](#journey) | 我怎样和 AI 一起试错？ | [开发手记](docs/JOURNEY.md) · [逐版记录](benchmarks/learner-v1/LOG.md) · [后续计划](docs/ROADMAP.md) |
+| [08　仓库目录](#files) | 想改一个功能，应该找哪个文件？ | [函数关系](docs/DEVELOPMENT.md) · [逐文件说明](docs/FILES.md) |
+| [09　开源范围](#scope) | 哪些内容可以拿来用？ | [分发说明](docs/release/DISTRIBUTION.md) · [许可](LICENSE) |
 
 <a id="demo"></a>
-## 一道题，看看它怎么陪你学
+## 01　产品实拍 · 一道题，看看它怎么陪你学
 
 ### 先算出差值，再回原文核对条件
 
@@ -50,14 +54,16 @@
 
 <a id="walkthrough"></a>
 
-## 在这里跟着操作
+## 02　使用教程 · 从导入资料到下次复习
 
-下图是教程第一步的真实窗口。**点下面的三角标题**即可在本页看后续步骤。图里的按钮是截图，想亲手操作时再打开已部署的聊天页。
+[打开在线教程，逐步翻页 →](https://aetheriuslumina.github.io/LocalMM-RAG/)　也可以留在本页，点击下方小三角展开实拍和说明。
+
+**第 01 步　找到资料入口**　点输入框左下角的加号，选“添加到知识库”。
 
 ![教程窗口实拍。点击输入框的加号，选择添加到知识库](docs/usage/guide-window.png)
 
 <details>
-<summary><strong>02–03　导入手册，决定是否允许在线回答</strong></summary>
+<summary><strong>第 02–03 步　导入手册，决定是否允许在线回答</strong></summary>
 
 选 [field.md](examples/weather-station/field.md)，把资料名称填成“野外观测手册”，点“长期入库”。左栏能勾选这份资料，才表示可以提问。如果还没出现，先打开左下角的“导入任务”。
 
@@ -70,7 +76,7 @@
 </details>
 
 <details>
-<summary><strong>04–07　发出第一问，指定追问背景，再对照两份资料</strong></summary>
+<summary><strong>第 04–07 步　发出第一问，指定追问背景，再对照两份资料</strong></summary>
 
 问“两个站为什么能比，差多少？” 先看 `[E1]`，点“原始 MD”回到手册。如果只想把一个条件改掉，在“本场原话”选中这一轮，点“作为本轮追问背景”，再问“一个站多记了五分钟呢？”
 
@@ -81,7 +87,7 @@
 </details>
 
 <details>
-<summary><strong>08–09　把错答暂停推荐，新开对话再找笔记</strong></summary>
+<summary><strong>第 08–09 步　把错答暂停推荐，新开对话再找笔记</strong></summary>
 
 在有笔记的回答下面点“查看 / 纠错”。写明原因后可暂停推荐，原稿仍保留。核对过后可以恢复。新开对话，选回同一份手册，换个问法找上次的记录。下图同一天就找到了卡片，正文仍然提醒要查原始记录。
 
@@ -90,7 +96,7 @@
 </details>
 
 <details>
-<summary><strong>10–12　临时文件、图片和窄屏怎么用</strong></summary>
+<summary><strong>第 10–12 步　临时文件、图片和窄屏怎么用</strong></summary>
 
 加号 → “本场附加文档”，放入 [fixture.md](examples/weather-station/fixture.md)。这份设备演练只供当前对话使用。想看一张图，另开对话选“添加图片”，使用 [observation.png](examples/weather-station/observation.png)。
 
@@ -105,7 +111,7 @@
 </details>
 
 <details>
-<summary><strong>13　换一种适合阅读的渐变配色</strong></summary>
+<summary><strong>第 13 步　换一种适合阅读的渐变配色</strong></summary>
 
 点右上角“外观”。六套主题各自带有文字颜色，浏览器会记住选择。
 
@@ -115,7 +121,11 @@
 
 <a id="results"></a>
 
-## 实验结果，直接在这里看
+## 03　实验结果 · 答得准吗，要等多久？
+
+[在线查询 200 轮答复和耗时 →](https://aetheriuslumina.github.io/LocalMM-RAG/results/)　选择“只看未完整答对”，就能逐条查看 11 轮失误。
+
+[实验教材与附件](benchmarks/learner-v1/run-123/README.md) · [题目设计](benchmarks/learner-v1/README.md) · [全部原问与每轮选书](benchmarks/learner-v1/run-123/results.md#全部原问) · [11 轮失误](benchmarks/learner-v1/run-123/results.md#先看-11-轮没有完整答对的地方) · [复算程序](benchmarks/learner-v1/run-123/verify.py)
 
 | 学生最后拿到的回答 | 一组五轮都答对 | 平均等待 | 九成请求用时不超过 |
 | :---: | :---: | :---: | :---: |
@@ -177,7 +187,9 @@
 [核对全部原问与逐轮结果](benchmarks/learner-v1/run-123/results.md) · [查看评分方法](benchmarks/learner-v1/METRICS.md) · [后续工程检查](benchmarks/learner-v1/ENGINEERING-124.md)
 
 <a id="flow"></a>
-## 一句话从输入框走到答案，经过哪些步骤
+## 04　运行机制 · 从输入问题到生成答案
+
+[在线展开各个模块 →](https://aetheriuslumina.github.io/LocalMM-RAG/workflow/) · [网页源码](deploy/dify/frontend-overlay/web/app/components/localmm-chat) · [Dify 工作流](deploy/dify/library-v4/chatflow-8770.yml)
 
 1. **把资料变成能找回的段落。** PDF 解析保留页序。Word 和 Markdown 保留结构和原件，另做候选页。表格和图片有自己的读取方式。
 2. **用两种方法找依据。** BM25 找原词，BGE-M3 找意思相近的段落。合并后用 Qwen3-Reranker 重新排序。对照多份资料时，为不同来源留位置。
@@ -186,9 +198,13 @@
 
 [![横向分层技术架构图，沿箭头阅读资料进入、证据筛选、回答分工和复习](docs/architecture/runtime.svg)](docs/architecture/runtime.svg)
 
-[放大矢量图](docs/architecture/runtime.svg) · [点模块看具体函数](docs/architecture/index.html) · [早期横版设计](docs/architecture/workflow.svg) · [最初的构想](docs/architecture/overview.png)
+[放大矢量图](docs/architecture/runtime.svg) · [早期横版设计](docs/architecture/workflow.svg) · [最初的构想](docs/architecture/overview.png)
 
-## 我能用自己的电脑跑吗？
+<a id="setup"></a>
+
+## 05　运行准备 · 我能用自己的电脑跑吗？
+
+- **只想浏览**　[在线教程](https://aetheriuslumina.github.io/LocalMM-RAG/)和[实验结果](https://aetheriuslumina.github.io/LocalMM-RAG/results/)均可直接使用。需要离线阅读时，点仓库顶部 **Code → Download ZIP**，解压后打开 `docs/usage/tour.html` 或 `benchmarks/learner-v1/run-123/index.html`。
 
 - **想先体验一个步骤**　有 Python 3.10 即可从项目根运行 `python -I -B -X utf8 examples/first_change.py`，观察同一句话改成“只要提示”后，程序怎样改变教学指令。这个例子不会调用模型。
 - **想用完整网页**　需要自己准备 Dify、Docker、模型和文档解析工具。[按顺序准备环境](docs/usage/WINDOWS_QUICKSTART.md)。配好后可双击桌面图标或按 **Ctrl + Alt + F10**。我在现有电脑上验证过，没有验证另一台空白电脑从头安装。
@@ -196,7 +212,7 @@
 
 <a id="stack"></a>
 
-## 技术栈与开发环境
+## 06　技术栈与开发环境
 
 验证环境使用 Windows x64、PowerShell 7 和 Docker Desktop 的 Linux 容器。本地推理使用支持 CUDA 的环境。网页基于 Dify 源码和固定依赖构建。复现时使用自己的服务地址、目录与账号，以下记录软件版本，不限定电脑型号。
 
@@ -211,13 +227,23 @@
 
 [Python 包版本](requirements/README.md) · [本机模型标识](deploy/windows/models.lock.json) · [重排模型版本](src/localmm_rag/model_integrity.py) · [前端构建版本](deploy/dify/frontend-overlay/README.md) · [在线协作配置](deploy/dify/library-v4/README.md)
 
+<a id="journey"></a>
+
+## 07　开发经历 · 我和 AI 怎样一起改这个产品
+
+起初我想少翻几次书。后来我发现，两本书都讲同一个概念时，一本给了定义，另一本的图里还藏着适用条件。只看回答是否流畅，很容易漏掉这些细节。
+
+我把验收方式改成连续追问。每轮都看学生在网页上实际收到了什么，能否点回原文，换个条件后还能不能接着答。这个过程里，AI 帮我写代码和排查问题，我负责提出学习场景、判断哪些改动可以迁移到其他教材，并保留失败记录。
+
+[从第一版读到 V4](docs/JOURNEY.md) · [逐版试错记录](benchmarks/learner-v1/LOG.md) · [还要改什么](docs/ROADMAP.md)
+
 <a id="files"></a>
 
-## 仓库目录
+## 08　仓库目录 · 从功能找到代码
 
 ```text
 LocalMM-RAG/
-├── README.md                         介绍、使用演示和七个阅读入口
+├── README.md                         九节导航、使用演示和实测结果
 ├── docs/
 │   ├── PROJECT.md                    产品、个人贡献和已知局限
 │   ├── START_HERE.md                 图文操作手册
@@ -239,22 +265,26 @@ LocalMM-RAG/
 │   ├── adapters/ · providers/         连接本机解析器
 │   ├── offline/                       独立分批解析、分块、检索对比
 │   ├── browser/                       真实网页检查
-│   └── release/ · tests/              文件导出核验、辅助测试
+│   └── release/ · tests/              公开文件核验、网页生成和辅助测试
 ├── tests/                            后端功能与错误处理检查
 ├── benchmarks/
 │   ├── learner-v1/                   教学题库、指标、工程结果和开发过程
 │   │   └── run-123/                  整卷原问、逐轮结果、离线核验
 │   ├── release/                      早期界面和取消任务记录
 │   └── experiments/                  独立环境复现记录
-├── .github/workflows/                自动检查配置
+├── .github/workflows/                自动检查与展示页发布
 ├── .gitattributes · .gitignore       文本格式与本机文件排除规则
 └── LICENSE                           自写部分的许可
 ```
 
 [按文件查用途和入口函数](docs/FILES.md) · [查看全部路径](tools/release/RELEASE_FILES.txt)
 
-## 仓库里能拿到什么
+<a id="scope"></a>
+
+## 09　开源范围与许可
 
 [后端与算法](src/localmm_rag) · [前端及部署](deploy/dify) · [模型准备与快捷键](deploy/windows) · [依赖清单](requirements) · [离线资料工具](tools/offline/README.md) · [网页检查](tools/browser/README.md) · [工程测试](tests/README.md) · [实验总目录](benchmarks/README.md) · [开源文件清单](tools/release/RELEASE_FILES.txt)
 
 这里保留我的实现、AI 协作过程总结、可复用样例和脱敏记录。模型权重由使用者自行取得。教材原件、私人对话、个人笔记、凭据和运行日志留在本机。自写部分采用 [MIT](LICENSE)，Dify 衍生文件等遵守[各自许可](docs/release/THIRD_PARTY.md)。[完整分发范围与检查方法](docs/release/DISTRIBUTION.md)
+
+[返回阅读导航 ↑](#guide)
