@@ -33,7 +33,7 @@ $builder = @('run', '--rm', '--user', '0', '--entrypoint', '/bin/sh',
   '--mount', "type=bind,source=$pnpmCache,target=/pnpm-store",
   '-e', 'COREPACK_HOME=/pnpm-store/corepack', '-e', 'NEXT_TELEMETRY_DISABLED=1',
   '-e', 'NODE_OPTIONS=--max-old-space-size=4096')
-docker @builder -w /workspace langgenius/dify-web:1.17.1 -lc 'corepack pnpm install --prod=false --frozen-lockfile --store-dir /pnpm-store/store'
+docker @builder -w /workspace langgenius/dify-web:1.17.1 -lc 'NODE_ENV=development corepack pnpm install --frozen-lockfile --store-dir /pnpm-store/store'
 if ($LASTEXITCODE -ne 0) { throw 'Frontend dependency installation failed' }
 docker @builder -w /workspace/web langgenius/dify-web:1.17.1 -lc 'corepack pnpm exec next build && tar -C /workspace -cf /workspace/context.tar Dockerfile.overlay web/.next/standalone web/.next/static web/public'
 if ($LASTEXITCODE -ne 0) { throw 'Frontend build failed' }

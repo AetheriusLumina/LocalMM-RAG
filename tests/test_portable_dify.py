@@ -35,7 +35,8 @@ class PortableDify(unittest.TestCase):
         if not source.exists():
             source=BACKEND/'deploy/start-backend.ps1'
         with tempfile.TemporaryDirectory() as directory:
-            root=Path(directory)
+            # Expand Windows 8.3 aliases before passing a direct path to the launcher.
+            root=Path(directory).resolve(strict=True)
             repo=root/'repo'
             entry=repo/'deploy/dify/library-v4/start-backend.ps1'
             entry.parent.mkdir(parents=True)
