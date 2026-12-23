@@ -1,0 +1,35 @@
+services:
+  web:
+    image: ${LOCALMM_WEB_IMAGE:-localmm/dify-web:local}
+    volumes:
+      - type: bind
+        source: ${LOCALMM_OPERATOR_FILE:?Set the absolute path to your private operator.json}
+        target: /run/localmm/operator.json
+        read_only: true
+        bind:
+          create_host_path: false
+    environment:
+      NEXT_PUBLIC_ENABLE_SINGLE_DOLLAR_LATEX: "true"
+      LOCALMM_ACCESS_FILE: /run/localmm/operator.json
+      LOCALMM_BACKEND_URL: http://host.docker.internal:8770
+      LOCALMM_PUBLIC_ORIGINS: ${LOCALMM_PUBLIC_ORIGINS:-http://localhost,http://127.0.0.1}
+      LOCALMM_APP_ID: ${LOCALMM_APP_ID:?Set the ID of your imported Dify app}
+      SERVER_CONSOLE_API_URL: http://api:5001
+      EXPERIMENTAL_ENABLE_VINEXT: "false"
+  nginx:
+    environment:
+      # Align the local ingress limit; service limits still apply.
+      NGINX_CLIENT_MAX_BODY_SIZE: "200M"
+  ssrf_proxy:
+    environment:
+      LOCALMM_BACKEND_PORT: "8770"
+    volumes:
+      # V4 keeps Dify's default deny and grants only its exact backend route.
+      - type: bind
+        source: ${LOCALMM_SQUID_MAIN_TEMPLATE:?Set the absolute path to squid-localmm.conf.template}
+        target: /etc/squid/squid.conf.template
+        read_only: true
+      - type: bind
+        source: ${LOCALMM_SQUID_TEMPLATE:?Set the absolute path to squid-common.conf.template}
+        target: /etc/squid/dify_common.conf.template
+        read_only: true

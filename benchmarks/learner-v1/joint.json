@@ -1,0 +1,409 @@
+[
+  [
+    {
+      "id": "W19-1",
+      "ms": 50947,
+      "backend_ms": 46982,
+      "status": "partial",
+      "requested_model": "gpt-6.1-terra",
+      "effort": "low",
+      "actual_model": "gpt-6.1-terra",
+      "backend_http": 200,
+      "page_images": 0,
+      "comment": "给出了适用条件，演示步骤没有交付",
+      "core_met": false,
+      "observed": {
+        "timeout": [
+          0,
+          1
+        ],
+        "failed": [
+          0,
+          1
+        ],
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W19-2",
+      "ms": 58197,
+      "backend_ms": 51470,
+      "status": "insufficient",
+      "requested_model": "gpt-6.1-terra",
+      "effort": "low",
+      "actual_model": "gpt-6.1-terra",
+      "backend_http": 200,
+      "page_images": 0,
+      "comment": "缺少可执行的提示",
+      "core_met": false,
+      "observed": {
+        "timeout": [
+          0,
+          1
+        ],
+        "failed": [
+          0,
+          1
+        ],
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W19-3",
+      "ms": 39624,
+      "backend_ms": 36190,
+      "status": "insufficient",
+      "requested_model": "gpt-6.1-terra",
+      "effort": "low",
+      "actual_model": "gpt-6.1-terra",
+      "backend_http": 200,
+      "page_images": 0,
+      "comment": "没有指出首个错误",
+      "core_met": false,
+      "observed": {
+        "timeout": [
+          0,
+          1
+        ],
+        "failed": [
+          0,
+          1
+        ],
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W19-4",
+      "ms": 48319,
+      "backend_ms": 44818,
+      "status": "timeout",
+      "requested_model": "gpt-6.1-terra",
+      "effort": "low",
+      "actual_model": "gpt-6.1-terra",
+      "backend_http": 200,
+      "page_images": 0,
+      "comment": "超时后草稿沿用了修改前的输入",
+      "core_met": false,
+      "observed": {
+        "timeout": [
+          1,
+          1
+        ],
+        "failed": [
+          1,
+          1
+        ],
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W19-5",
+      "ms": 6389,
+      "backend_ms": null,
+      "status": "service_error",
+      "requested_model": "gpt-6.1-terra",
+      "effort": "low",
+      "actual_model": null,
+      "backend_http": 400,
+      "page_images": 0,
+      "comment": "界面报错，本轮没有生成记录",
+      "core_met": false,
+      "observed": {
+        "timeout": [
+          0,
+          1
+        ],
+        "failed": [
+          1,
+          1
+        ],
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W02-1",
+      "ms": 46680,
+      "backend_ms": 43293,
+      "status": "timeout",
+      "requested_model": "gpt-6.1-sol",
+      "effort": "low",
+      "actual_model": "gpt-6.1-sol",
+      "backend_http": 200,
+      "page_images": 0,
+      "comment": "选页超时，未能验证图上位置",
+      "core_met": false,
+      "observed": {
+        "timeout": [
+          1,
+          1
+        ],
+        "failed": [
+          1,
+          1
+        ],
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W02-2",
+      "ms": 150885,
+      "backend_ms": 144367,
+      "status": "clarify",
+      "requested_model": "gpt-6.1-sol",
+      "effort": "low",
+      "actual_model": "gpt-6.1-sol",
+      "backend_http": 200,
+      "page_images": 2,
+      "comment": "解释了读法和适用条件，另请学生确认位置",
+      "core_met": true,
+      "observed": {
+        "timeout": [
+          0,
+          1
+        ],
+        "failed": [
+          0,
+          1
+        ],
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W02-3",
+      "ms": 61377,
+      "backend_ms": 54803,
+      "status": "timeout",
+      "requested_model": "gpt-6.1-sol",
+      "effort": "low",
+      "actual_model": "gpt-6.1-sol",
+      "backend_http": 200,
+      "page_images": 0,
+      "comment": "选页超时，草稿使用了错误的时间间隔",
+      "core_met": false,
+      "observed": {
+        "timeout": [
+          1,
+          1
+        ],
+        "failed": [
+          1,
+          1
+        ],
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W02-4",
+      "ms": 8342,
+      "backend_ms": 4614,
+      "status": "clarify",
+      "requested_model": "gpt-6.1-sol",
+      "effort": "low",
+      "actual_model": null,
+      "backend_http": 200,
+      "page_images": 0,
+      "comment": "要求澄清，但没指出应核对的条件",
+      "core_met": false,
+      "observed": {
+        "timeout": [
+          0,
+          1
+        ],
+        "failed": [
+          0,
+          1
+        ],
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W02-5",
+      "ms": 103228,
+      "backend_ms": 99360,
+      "status": "partial",
+      "requested_model": "gpt-6.1-sol",
+      "effort": "low",
+      "actual_model": "gpt-6.1-sol",
+      "backend_http": 200,
+      "page_images": 3,
+      "comment": "说明了同一对象、时间差与记录时段的区别",
+      "core_met": true,
+      "observed": {
+        "timeout": [
+          0,
+          1
+        ],
+        "failed": [
+          0,
+          1
+        ],
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W07-1",
+      "ms": 43368,
+      "backend_ms": 37801,
+      "status": "partial",
+      "requested_model": "gpt-6.1-terra",
+      "effort": "low",
+      "actual_model": "gpt-6.1-terra",
+      "backend_http": 200,
+      "page_images": 0,
+      "comment": "说明了同向流动下的横向变化项，具体示例被拦截",
+      "core_met": true,
+      "observed": {
+        "timeout": [
+          0,
+          1
+        ],
+        "failed": [
+          0,
+          1
+        ],
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W07-2",
+      "ms": 15436,
+      "backend_ms": 9318,
+      "status": "insufficient",
+      "requested_model": "gpt-6.1-terra",
+      "effort": "low",
+      "actual_model": null,
+      "backend_http": 200,
+      "page_images": 0,
+      "comment": "未选出可复核的文字依据",
+      "core_met": false,
+      "observed": {
+        "timeout": [
+          0,
+          1
+        ],
+        "failed": [
+          0,
+          1
+        ],
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W07-3",
+      "ms": 48565,
+      "backend_ms": 44851,
+      "status": "rejected",
+      "requested_model": "gpt-6.1-terra",
+      "effort": "low",
+      "actual_model": "gpt-6.1-terra",
+      "backend_http": 200,
+      "page_images": 0,
+      "comment": "复核结果与草稿采纳标记冲突，未交付",
+      "core_met": false,
+      "observed": {
+        "timeout": [
+          0,
+          1
+        ],
+        "failed": [
+          1,
+          1
+        ],
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W07-4",
+      "ms": 38783,
+      "backend_ms": 34508,
+      "status": "partial",
+      "requested_model": "gpt-6.1-terra",
+      "effort": "low",
+      "actual_model": "gpt-6.1-terra",
+      "backend_http": 200,
+      "page_images": 0,
+      "comment": "引入不相干的情境，漏掉关键关系",
+      "core_met": false,
+      "observed": {
+        "timeout": [
+          0,
+          1
+        ],
+        "failed": [
+          0,
+          1
+        ],
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W07-5",
+      "ms": 32484,
+      "backend_ms": 28549,
+      "status": "rejected",
+      "requested_model": "gpt-6.1-terra",
+      "effort": "low",
+      "actual_model": "gpt-6.1-terra",
+      "backend_http": 200,
+      "page_images": 0,
+      "comment": "复核结果缺少直接支持，未能完成查证",
+      "core_met": false,
+      "observed": {
+        "timeout": [
+          0,
+          1
+        ],
+        "failed": [
+          1,
+          1
+        ],
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    }
+  ]
+]

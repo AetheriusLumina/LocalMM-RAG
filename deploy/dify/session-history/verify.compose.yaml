@@ -1,0 +1,39 @@
+services:
+  db:
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_DB: localmm_history_fixture
+      POSTGRES_HOST_AUTH_METHOD: trust
+    tmpfs:
+      - /var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "postgres", "-d", "localmm_history_fixture"]
+      interval: 2s
+      timeout: 2s
+      retries: 30
+  redis:
+    image: redis:6-alpine
+    command: ["redis-server", "--save", "", "--appendonly", "no"]
+    tmpfs:
+      - /data
+  verify:
+    image: localmm/dify-api:history
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_started
+    environment:
+      DB_USERNAME: postgres
+      DB_HOST: db
+      DB_DATABASE: localmm_history_fixture
+      REDIS_HOST: redis
+      CELERY_BROKER_URL: redis://redis:6379/1
+      LOCALMM_EMPTY_FIXTURE: "1"
+      PYTHONPATH: /app/api
+    volumes:
+      - ./verify_fixture.py:/tmp/verify_fixture.py:ro
+    entrypoint: ["/bin/sh", "-ec", "flask upgrade-db && python /tmp/verify_fixture.py"]
+networks:
+  default:
+    internal: true

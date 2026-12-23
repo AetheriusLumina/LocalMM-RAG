@@ -1,0 +1,430 @@
+app:
+  description: 本地教材与本场资料问答、原页来源、可选 Codex 核验。
+  icon: 📚
+  icon_background: '#FFEAD5'
+  icon_type: emoji
+  mode: advanced-chat
+  name: LocalMM-RAG V4 本地学习助手
+  use_icon_as_answer_icon: false
+dependencies: []
+kind: app
+version: 0.6.0
+workflow:
+  conversation_variables: []
+  environment_variables: []
+  features:
+    file_upload:
+      allowed_file_extensions:
+      - .JPG
+      - .JPEG
+      - .PNG
+      - .GIF
+      - .WEBP
+      - .SVG
+      allowed_file_types:
+      - image
+      allowed_file_upload_methods:
+      - local_file
+      - remote_url
+      enabled: false
+      fileUploadConfig:
+        attachment_image_file_size_limit: 2
+        audio_file_size_limit: 50
+        batch_count_limit: 5
+        file_size_limit: 15
+        file_upload_limit: 20
+        image_file_batch_limit: 10
+        image_file_size_limit: 10
+        single_chunk_attachment_limit: 10
+        video_file_size_limit: 100
+        workflow_file_upload_limit: 10
+      image:
+        enabled: false
+        number_limits: 3
+        transfer_methods:
+        - local_file
+        - remote_url
+      number_limits: 3
+    opening_statement: 可以直接说说你读到哪里、哪里没看懂。我会根据所选资料回答，附上能核对的出处。依据不够时会说明还缺什么。
+    retriever_resource:
+      enabled: false
+    sensitive_word_avoidance:
+      enabled: false
+    speech_to_text:
+      enabled: false
+    suggested_questions: []
+    suggested_questions_after_answer:
+      enabled: false
+    text_to_speech:
+      enabled: false
+      language: ''
+      voice: ''
+  graph:
+    nodes:
+    - id: start
+      type: custom
+      width: 244
+      height: 100
+      position:
+        x: 0
+        y: 220
+      positionAbsolute:
+        x: 0
+        y: 220
+      sourcePosition: right
+      targetPosition: left
+      selected: false
+      data:
+        type: start
+        title: 用户提问
+        variables:
+        - type: text-input
+          variable: codex_model
+          label: Codex模型
+          required: false
+          max_length: 100
+          default: ''
+        - type: text-input
+          variable: codex_reasoning_effort
+          label: Codex思考强度
+          required: false
+          max_length: 32
+          default: ''
+        - type: text-input
+          variable: codex_allow_online
+          label: Codex补救许可
+          required: false
+          max_length: 5
+          default: 'false'
+        - type: text-input
+          variable: book_selections_json
+          label: 知识库书版本
+          required: false
+          max_length: 24000
+          default: '[]'
+        - type: text-input
+          variable: conversation_context_json
+          label: 本轮对话语境
+          required: false
+          max_length: 24000
+          default: ''
+        - type: text-input
+          variable: attachment_ids_json
+          label: 本次图片身份
+          required: false
+          max_length: 512
+          default: ''
+        - type: text-input
+          variable: request_control_json
+          label: 本题取消控制
+          required: false
+          max_length: 256
+          default: ''
+        - type: text-input
+          variable: temporary_document_ids_json
+          label: 本场临时文档身份
+          required: false
+          max_length: 512
+          default: ''
+        desc: ''
+        selected: false
+    - id: encode
+      type: custom
+      width: 244
+      height: 100
+      position:
+        x: 330
+        y: 220
+      positionAbsolute:
+        x: 330
+        y: 220
+      sourcePosition: right
+      targetPosition: left
+      selected: false
+      data:
+        type: code
+        title: 编码问题
+        code_language: python3
+        code: "import json\nimport re\n\ndef main(query: str, codex_model: str = '',\
+          \ codex_reasoning_effort: str = '', codex_allow_online: str = 'false', book_selections_json:\
+          \ str = '', conversation_context_json: str = '', attachment_ids_json: str\
+          \ = '', request_control_json: str = '', note_actor_id: str = '', note_conversation_id:\
+          \ str = '', temporary_document_ids_json: str = '') -> dict:\n    # Both\
+          \ settings belong to this message; local answers still use the local model.\n\
+          \    model = codex_model or ''\n    effort = codex_reasoning_effort or ''\n\
+          \    flag = (codex_allow_online or 'false').strip().lower()\n    if flag\
+          \ not in ('true', 'false'):\n        raise ValueError(\"Invalid Codex availability\
+          \ flag\")\n    payload = {\"query\": query, \"allow_codex\": flag == 'true'}\n\
+          \    # These values are bound to sys selectors by the graph, never start\
+          \ inputs.\n    # Older clients without system identity still receive a normal\
+          \ answer.\n    actor_pattern = r\"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\"\
+          \n    if note_actor_id and note_conversation_id:\n        if not re.fullmatch(actor_pattern,note_actor_id)\
+          \ or not re.fullmatch(actor_pattern,note_conversation_id):\n           \
+          \ raise ValueError(\"Invalid authenticated note identity\")\n        payload[\"\
+          note_context\"]={\"owner_id\":note_actor_id,\"conversation_id\":note_conversation_id}\n\
+          \    if model or effort:\n        if not model or not effort:\n        \
+          \    raise ValueError(\"Codex model and reasoning effort must be selected\
+          \ together\")\n        payload[\"codex\"] = {\"model\": model, \"reasoning_effort\"\
+          : effort}\n    if book_selections_json:\n        # Only identities cross\
+          \ the workflow; backend revalidates registered\n        # versions and source\
+          \ hashes. Paths and ready flags are never accepted.\n        if not isinstance(book_selections_json,\
+          \ str) or len(book_selections_json) > 24000:\n            raise ValueError(\"\
+          Invalid book selection transport\")\n        selections = json.loads(book_selections_json)\n\
+          \        if not isinstance(selections, list) or any(not isinstance(item,\
+          \ dict)\n                or set(item) != {\"book_id\", \"version\"}\n  \
+          \              or any(not isinstance(item[key], str) for key in (\"book_id\"\
+          , \"version\"))\n                for item in selections):\n            raise\
+          \ ValueError(\"Select registered book identities only\")\n        payload[\"\
+          book_selections\"] = selections\n    if conversation_context_json:\n   \
+          \     # The standalone Dify code node cannot import our backend package.\n\
+          \        # Validate the same bounded transport here and again at the server.\n\
+          \        if not isinstance(conversation_context_json,str) or len(conversation_context_json)>24000:\n\
+          \            raise ValueError(\"Invalid conversation transport\")\n    \
+          \    context=json.loads(conversation_context_json)\n        if not isinstance(context,dict)\
+          \ or not {\"messages\",\"omitted_messages\"}<=set(context) or set(context)-{\"\
+          messages\",\"omitted_messages\",\"focus_pair\"}:\n            raise ValueError(\"\
+          Invalid conversation fields\")\n        messages=context[\"messages\"];omitted=context[\"\
+          omitted_messages\"]\n        if type(omitted) is not int or not 0<=omitted<=1000000\
+          \ or not isinstance(messages,list) or len(messages)>8 or len(messages)%2:\n\
+          \            raise ValueError(\"Invalid conversation window\")\n       \
+          \ if \"focus_pair\" in context and (type(context[\"focus_pair\"]) is not\
+          \ int or not 0<=context[\"focus_pair\"]<len(messages)//2):\n           \
+          \ raise ValueError(\"Invalid selected conversation pair\")\n        total=0\n\
+          \        for n,message in enumerate(messages):\n            if not isinstance(message,dict)\
+          \ or set(message)!={\"role\",\"content\"} or message[\"role\"]!=(\"user\"\
+          \ if n%2==0 else \"assistant\") or not isinstance(message[\"content\"],str)\
+          \ or not message[\"content\"].strip():\n                raise ValueError(\"\
+          Invalid conversation message\")\n            total+=len(message[\"content\"\
+          ])\n        if total>6000:raise ValueError(\"Conversation exceeds intent\
+          \ window\")\n        payload[\"conversation\"]=context\n    if attachment_ids_json:\n\
+          \        if not isinstance(attachment_ids_json,str) or len(attachment_ids_json)>512:raise\
+          \ ValueError(\"Invalid image attachment transport\")\n        ids=json.loads(attachment_ids_json)\n\
+          \        if not isinstance(ids,list) or len(ids)>3 or any(not isinstance(item,str)\
+          \ or not re.fullmatch(r\"[0-9a-f]{32}\",item) for item in ids) or len(set(ids))!=len(ids):\n\
+          \            raise ValueError(\"Expected unique registered image IDs only\"\
+          )\n        if ids:payload[\"attachment_ids\"]=ids\n    if temporary_document_ids_json:\n\
+          \        if not isinstance(temporary_document_ids_json,str) or len(temporary_document_ids_json)>512:raise\
+          \ ValueError(\"Invalid temporary document transport\")\n        ids=json.loads(temporary_document_ids_json)\n\
+          \        if not isinstance(ids,list) or len(ids)>3 or any(not isinstance(item,str)\
+          \ or not re.fullmatch(r\"[0-9a-f]{32}\",item) for item in ids) or len(set(ids))!=len(ids):\n\
+          \            raise ValueError(\"Expected unique registered temporary document\
+          \ IDs only\")\n        if ids:payload[\"temporary_document_ids\"]=ids\n\
+          \    if request_control_json:\n        if not isinstance(request_control_json,str)\
+          \ or len(request_control_json)>256:raise ValueError(\"Invalid cancellation\
+          \ transport\")\n        control=json.loads(request_control_json)\n     \
+          \   if not isinstance(control,dict) or set(control)!={\"request_id\",\"\
+          cancel_token\"} or not isinstance(control[\"request_id\"],str) or not re.fullmatch(r\"\
+          [0-9a-f]{32}\",control[\"request_id\"]) or not isinstance(control[\"cancel_token\"\
+          ],str) or not re.fullmatch(r\"[0-9a-f]{64}\",control[\"cancel_token\"]):\n\
+          \            raise ValueError(\"Invalid cancellation capability\")\n   \
+          \     payload[\"request_control\"]=control\n    return {\"payload\": json.dumps(payload,\
+          \ ensure_ascii=False)}\n"
+        variables:
+        - variable: query
+          value_selector:
+          - sys
+          - query
+        - variable: codex_model
+          value_selector:
+          - start
+          - codex_model
+        - variable: codex_reasoning_effort
+          value_selector:
+          - start
+          - codex_reasoning_effort
+        - variable: codex_allow_online
+          value_selector:
+          - start
+          - codex_allow_online
+        - variable: book_selections_json
+          value_selector:
+          - start
+          - book_selections_json
+        - variable: conversation_context_json
+          value_selector:
+          - start
+          - conversation_context_json
+        - variable: attachment_ids_json
+          value_selector:
+          - start
+          - attachment_ids_json
+        - variable: request_control_json
+          value_selector:
+          - start
+          - request_control_json
+        - variable: temporary_document_ids_json
+          value_selector:
+          - start
+          - temporary_document_ids_json
+        - variable: note_actor_id
+          value_selector:
+          - sys
+          - user_id
+        - variable: note_conversation_id
+          value_selector:
+          - sys
+          - conversation_id
+        outputs:
+          payload:
+            type: string
+            children: null
+        desc: ''
+        selected: false
+    - id: request
+      type: custom
+      width: 244
+      height: 100
+      position:
+        x: 660
+        y: 220
+      positionAbsolute:
+        x: 660
+        y: 220
+      sourcePosition: right
+      targetPosition: left
+      selected: false
+      data:
+        type: http-request
+        title: 本地证据与回答
+        method: post
+        url: http://host.docker.internal:8770/chat
+        authorization:
+          type: no-auth
+        headers: 'Content-Type: application/json'
+        params: ''
+        body:
+          type: json
+          data:
+          - id: json-body
+            key: ''
+            type: text
+            value: '{{#encode.payload#}}'
+        timeout:
+          connect: 10
+          read: 450
+          write: 30
+        ssl_verify: true
+        retry_config:
+          enabled: false
+          max_retries: 0
+          retry_interval: 1000
+        desc: ''
+        selected: false
+    - id: decode
+      type: custom
+      width: 244
+      height: 100
+      position:
+        x: 990
+        y: 220
+      positionAbsolute:
+        x: 990
+        y: 220
+      sourcePosition: right
+      targetPosition: left
+      selected: false
+      data:
+        type: code
+        title: 校验服务返回
+        code_language: python3
+        code: "import json\n\ndef main(body: str, status_code: int) -> dict:\n   \
+          \ # Workflow success describes the DSL run, not whether the backend delivered\n\
+          \    # usable evidence. A terminal HTML comment carries that bounded status\
+          \ to\n    # the chat history helper without adding visible UI text or model\
+          \ prose.\n    status = 'error'\n    answer = '本地知识库服务暂不可用，请稍后重试。'\n    if\
+          \ status_code == 200:\n        answer = '回答未通过核验，本次没有生成可靠的教材答案。'\n     \
+          \   try:\n            result = json.loads(body)\n        except (ValueError,\
+          \ TypeError):\n            result = None\n        if isinstance(result,\
+          \ dict):\n            candidate = result.get('answer')\n            # Missing\
+          \ status supports old successful backend responses only;\n            #\
+          \ an explicit unknown status must not become conversational facts.\n   \
+          \         delivered = result.get('status', 'answered')\n            if delivered\
+          \ in ('answered', 'partial', 'insufficient', 'clarify', 'error', 'cancelled')\
+          \ and isinstance(candidate, str) and candidate.strip():\n              \
+          \  status, answer = delivered, candidate\n    return {'answer': answer +\
+          \ '\\n\\n<!-- localmm-delivery:v1:' + status + ' -->'}\n"
+        variables:
+        - variable: body
+          value_selector:
+          - request
+          - body
+        - variable: status_code
+          value_selector:
+          - request
+          - status_code
+        outputs:
+          answer:
+            type: string
+            children: null
+        desc: ''
+        selected: false
+    - id: answer
+      type: custom
+      width: 244
+      height: 100
+      position:
+        x: 1320
+        y: 220
+      positionAbsolute:
+        x: 1320
+        y: 220
+      sourcePosition: right
+      targetPosition: left
+      selected: false
+      data:
+        type: answer
+        title: 教材回答与来源
+        answer: '{{#decode.answer#}}'
+        variables: []
+        desc: ''
+        selected: false
+    edges:
+    - id: start-encode
+      source: start
+      target: encode
+      sourceHandle: source
+      targetHandle: target
+      type: custom
+      data:
+        sourceType: start
+        targetType: code
+        isInIteration: false
+        isInLoop: false
+    - id: encode-request
+      source: encode
+      target: request
+      sourceHandle: source
+      targetHandle: target
+      type: custom
+      data:
+        sourceType: code
+        targetType: http-request
+        isInIteration: false
+        isInLoop: false
+    - id: request-decode
+      source: request
+      target: decode
+      sourceHandle: source
+      targetHandle: target
+      type: custom
+      data:
+        sourceType: http-request
+        targetType: code
+        isInIteration: false
+        isInLoop: false
+    - id: decode-answer
+      source: decode
+      target: answer
+      sourceHandle: source
+      targetHandle: target
+      type: custom
+      data:
+        sourceType: code
+        targetType: answer
+        isInIteration: false
+        isInLoop: false
+    viewport:
+      x: 30
+      y: 120
+      zoom: 0.7
+  rag_pipeline_variables: []

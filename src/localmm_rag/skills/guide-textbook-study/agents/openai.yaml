@@ -1,0 +1,4 @@
+interface:
+  display_name: "教材伴学"
+  short_description: "帮助学生用已选资料复述、核对条件并练习，区分原文与个人笔记"
+  default_prompt: "使用 $guide-textbook-study 帮我核对这段复述，先给一个提示。"

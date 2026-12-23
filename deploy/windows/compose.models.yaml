@@ -1,0 +1,37 @@
+x-ollama: &ollama
+  image: ${LOCALMM_OLLAMA_IMAGE:?Use prepare_models.py}
+  restart: "no"
+  environment:
+    OLLAMA_HOST: "0.0.0.0:11434"
+    OLLAMA_NO_CLOUD: "1"
+    OLLAMA_MAX_LOADED_MODELS: "1"
+    OLLAMA_NUM_PARALLEL: "1"
+  security_opt:
+    - no-new-privileges:true
+  deploy:
+    resources:
+      reservations:
+        devices:
+          - driver: nvidia
+            count: 1
+            capabilities: [gpu]
+
+services:
+  embedding:
+    <<: *ollama
+    mem_limit: 6g
+    ports:
+      - "127.0.0.1:${LOCALMM_EMBEDDING_PORT:?Use prepare_models.py}:11434"
+    volumes:
+      - type: bind
+        source: ${LOCALMM_MODEL_ROOT:?Use prepare_models.py}/ollama/embedding
+        target: /root/.ollama
+  generation:
+    <<: *ollama
+    mem_limit: 8g
+    ports:
+      - "127.0.0.1:${LOCALMM_GENERATION_PORT:?Use prepare_models.py}:11434"
+    volumes:
+      - type: bind
+        source: ${LOCALMM_MODEL_ROOT:?Use prepare_models.py}/ollama/generation
+        target: /root/.ollama

@@ -1,0 +1,8 @@
+services:
+  api:
+    image: ${LOCALMM_HISTORY_API_IMAGE:-localmm/dify-api:history}
+    environment:
+      LOCALMM_APP_ID: ${LOCALMM_APP_ID:?Set the ID of your imported Dify app}
+  web:
+    environment:
+      LOCALMM_HISTORY_ENABLED: "true"

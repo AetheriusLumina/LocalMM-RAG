@@ -1,0 +1,3783 @@
+[
+  [
+    {
+      "id": "W21-1",
+      "backend_ms": 19667,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 24702,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 5593,
+          "stop": "stop",
+          "tokens": 97
+        }
+      ],
+      "note_status": "pending_evidence_review",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 3
+    },
+    {
+      "id": "W21-2",
+      "backend_ms": 11589,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 21983,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 3396,
+          "stop": "stop",
+          "tokens": 145
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 2
+    },
+    {
+      "id": "W21-3",
+      "backend_ms": 11424,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 17577,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 3162,
+          "stop": "stop",
+          "tokens": 145
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 2
+    },
+    {
+      "id": "W21-4",
+      "backend_ms": 10833,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 14696,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 3420,
+          "stop": "stop",
+          "tokens": 176
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 2
+    },
+    {
+      "id": "W21-5",
+      "backend_ms": 4039,
+      "status": "clarify",
+      "backend_status": "clarify",
+      "ms": 10228,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W22-1",
+      "backend_ms": 7481,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 11205,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 5169,
+          "stop": "stop",
+          "tokens": 360
+        }
+      ],
+      "note_status": "pending_evidence_review",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 3
+    },
+    {
+      "id": "W22-2",
+      "backend_ms": 9183,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 17292,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 3124,
+          "stop": "stop",
+          "tokens": 179
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 2
+    },
+    {
+      "id": "W22-3",
+      "backend_ms": 8979,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 17002,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 4174,
+          "stop": "stop",
+          "tokens": 308
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 4
+    },
+    {
+      "id": "W22-4",
+      "backend_ms": 9589,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 15094,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 3714,
+          "stop": "stop",
+          "tokens": 230
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 3
+    },
+    {
+      "id": "W22-5",
+      "backend_ms": 60080,
+      "status": "no_receipt",
+      "backend_status": "insufficient",
+      "ms": null,
+      "can_send": null,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 3016,
+          "stop": "stop",
+          "tokens": 56
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": null,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 0
+    }
+  ],
+  [
+    {
+      "id": "W21-1",
+      "backend_ms": 31183,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 36215,
+      "can_send": true,
+      "mode": "quiz",
+      "generations": [
+        {
+          "ms": 11440,
+          "stop": "stop",
+          "tokens": 67
+        }
+      ],
+      "note_status": "not_eligible_learning_request",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W21-2",
+      "backend_ms": 9842,
+      "status": "clarify",
+      "backend_status": "clarify",
+      "ms": 13711,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 7379,
+          "stop": "stop",
+          "tokens": 83
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": true,
+      "citations": 2
+    },
+    {
+      "id": "W21-3",
+      "backend_ms": 0,
+      "status": "clarify",
+      "backend_status": "clarify",
+      "ms": 6005,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": true,
+      "citations": 0
+    },
+    {
+      "id": "W21-4",
+      "backend_ms": 0,
+      "status": "clarify",
+      "backend_status": "clarify",
+      "ms": 3589,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": true,
+      "citations": 0
+    },
+    {
+      "id": "W21-5",
+      "backend_ms": 8820,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 12324,
+      "can_send": true,
+      "mode": "quiz",
+      "generations": [
+        {
+          "ms": 6368,
+          "stop": "stop",
+          "tokens": 191
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": true,
+      "citations": 0
+    },
+    {
+      "id": "W22-1",
+      "backend_ms": 1912,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 5585,
+      "can_send": true,
+      "mode": "recall",
+      "generations": [],
+      "note_status": "not_eligible_learning_request",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W22-2",
+      "backend_ms": 8310,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 11968,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 5881,
+          "stop": "stop",
+          "tokens": 154
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": true,
+      "citations": 2
+    },
+    {
+      "id": "W22-3",
+      "backend_ms": 11801,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 20640,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 3914,
+          "stop": "stop",
+          "tokens": 242
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 4
+    },
+    {
+      "id": "W22-4",
+      "backend_ms": 14373,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 17929,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 4890,
+          "stop": "stop",
+          "tokens": 352
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 5
+    },
+    {
+      "id": "W22-5",
+      "backend_ms": 10096,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 13888,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 1814,
+          "stop": "stop",
+          "tokens": 56
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 0
+    }
+  ],
+  [
+    {
+      "id": "W21-1",
+      "backend_ms": 14137,
+      "status": "answered",
+      "backend_status": "answered",
+      "ms": 19447,
+      "can_send": true,
+      "mode": "quiz",
+      "generations": [
+        {
+          "ms": 1828,
+          "stop": "stop",
+          "tokens": 67
+        }
+      ],
+      "note_status": "not_eligible_learning_request",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W21-2",
+      "backend_ms": 7782,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 11545,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 3441,
+          "stop": "stop",
+          "tokens": 199
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 3
+    },
+    {
+      "id": "W21-3",
+      "backend_ms": 10611,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 18619,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 3180,
+          "stop": "stop",
+          "tokens": 204
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 4
+    },
+    {
+      "id": "W21-4",
+      "backend_ms": 10919,
+      "status": "clarify",
+      "backend_status": "clarify",
+      "ms": 14481,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 3487,
+          "stop": "stop",
+          "tokens": 168
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 2
+    },
+    {
+      "id": "W21-5",
+      "backend_ms": 11512,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 17195,
+      "can_send": true,
+      "mode": "quiz",
+      "generations": [
+        {
+          "ms": 3166,
+          "stop": "stop",
+          "tokens": 191
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W22-1",
+      "backend_ms": 1899,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 5421,
+      "can_send": true,
+      "mode": "recall",
+      "generations": [],
+      "note_status": "not_eligible_learning_request",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W22-2",
+      "backend_ms": 4679,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 8056,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 2293,
+          "stop": "stop",
+          "tokens": 154
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": true,
+      "citations": 2
+    },
+    {
+      "id": "W22-3",
+      "backend_ms": 8344,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 16610,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 3660,
+          "stop": "stop",
+          "tokens": 242
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 4
+    },
+    {
+      "id": "W22-4",
+      "backend_ms": 9781,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 13550,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 4693,
+          "stop": "stop",
+          "tokens": 352
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 5
+    },
+    {
+      "id": "W22-5",
+      "backend_ms": 5958,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 9604,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 974,
+          "stop": "stop",
+          "tokens": 56
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 0
+    }
+  ],
+  [
+    {
+      "id": "W03-1",
+      "backend_ms": 4883,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 8821,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 2781,
+          "stop": "stop",
+          "tokens": 151
+        }
+      ],
+      "note_status": "pending_evidence_review",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 2
+    },
+    {
+      "id": "W03-2",
+      "backend_ms": 7625,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 13168,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W03-3",
+      "backend_ms": 3061,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 6521,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W03-4",
+      "backend_ms": 2908,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 6324,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W03-5",
+      "backend_ms": 3332,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 6731,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W06-1",
+      "backend_ms": 7497,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 11063,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 5153,
+          "stop": "stop",
+          "tokens": 331
+        }
+      ],
+      "note_status": "pending_evidence_review",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 4
+    },
+    {
+      "id": "W06-2",
+      "backend_ms": 4644,
+      "status": "clarify",
+      "backend_status": "clarify",
+      "ms": 12967,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W06-3",
+      "backend_ms": 3563,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 7129,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W06-4",
+      "backend_ms": 7081,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 10596,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 3210,
+          "stop": "stop",
+          "tokens": 164
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 1
+    },
+    {
+      "id": "W06-5",
+      "backend_ms": 5581,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 9037,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W08-1",
+      "backend_ms": 35116,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 46866,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 25513,
+          "stop": "length",
+          "tokens": 2400
+        },
+        {
+          "ms": 7090,
+          "stop": "stop",
+          "tokens": 265
+        }
+      ],
+      "note_status": "pending_evidence_review",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 4
+    },
+    {
+      "id": "W08-2",
+      "backend_ms": 12112,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 20515,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 5177,
+          "stop": "stop",
+          "tokens": 356
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 4
+    },
+    {
+      "id": "W08-3",
+      "backend_ms": 5956,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 11806,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W08-4",
+      "backend_ms": 6851,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 10426,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 2583,
+          "stop": "stop",
+          "tokens": 50
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 2
+    },
+    {
+      "id": "W08-5",
+      "backend_ms": 6512,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 9858,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W11-1",
+      "backend_ms": 2747,
+      "status": "interrupted",
+      "backend_status": "insufficient",
+      "ms": null,
+      "can_send": null,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible",
+      "note_warning": null,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    }
+  ],
+  [
+    {
+      "id": "W11-1",
+      "backend_ms": 2413,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 7595,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W11-2",
+      "backend_ms": 17208,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 20702,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 3998,
+          "stop": "stop",
+          "tokens": 257
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": true,
+      "citations": 5
+    },
+    {
+      "id": "W11-3",
+      "backend_ms": 7623,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 16028,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W11-4",
+      "backend_ms": 8991,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 12824,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 3827,
+          "stop": "stop",
+          "tokens": 162
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 3
+    },
+    {
+      "id": "W11-5",
+      "backend_ms": 8214,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 11774,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    }
+  ],
+  [
+    {
+      "id": "W01-1",
+      "backend_ms": 1784,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 5235,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W01-2",
+      "backend_ms": 0,
+      "status": "clarify",
+      "backend_status": "clarify",
+      "ms": 3345,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": true,
+      "citations": 0
+    },
+    {
+      "id": "W01-3",
+      "backend_ms": 0,
+      "status": "clarify",
+      "backend_status": "clarify",
+      "ms": 3502,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": true,
+      "citations": 0
+    },
+    {
+      "id": "W01-4",
+      "backend_ms": 1641,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 5192,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": true,
+      "citations": 0
+    },
+    {
+      "id": "W01-5",
+      "backend_ms": 0,
+      "status": "clarify",
+      "backend_status": "clarify",
+      "ms": 3497,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": true,
+      "citations": 0
+    },
+    {
+      "id": "W04-1",
+      "backend_ms": 4956,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 8609,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 2993,
+          "stop": "stop",
+          "tokens": 142
+        }
+      ],
+      "note_status": "pending_evidence_review",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 3
+    },
+    {
+      "id": "W04-2",
+      "backend_ms": 9241,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 17182,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 3810,
+          "stop": "stop",
+          "tokens": 253
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 3
+    },
+    {
+      "id": "W04-3",
+      "backend_ms": 5094,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 8643,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W04-4",
+      "backend_ms": 3175,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 6672,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W04-5",
+      "backend_ms": 3140,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 6628,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W05-1",
+      "backend_ms": 1516,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 4965,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W05-2",
+      "backend_ms": 1665,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 5061,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": true,
+      "citations": 0
+    },
+    {
+      "id": "W05-3",
+      "backend_ms": 0,
+      "status": "clarify",
+      "backend_status": "clarify",
+      "ms": 3802,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": true,
+      "citations": 0
+    },
+    {
+      "id": "W05-4",
+      "backend_ms": 0,
+      "status": "clarify",
+      "backend_status": "clarify",
+      "ms": 3400,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": true,
+      "citations": 0
+    },
+    {
+      "id": "W05-5",
+      "backend_ms": 0,
+      "status": "clarify",
+      "backend_status": "clarify",
+      "ms": 3599,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": true,
+      "citations": 0
+    },
+    {
+      "id": "W09-1",
+      "backend_ms": 4583,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 8246,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 2500,
+          "stop": "stop",
+          "tokens": 103
+        }
+      ],
+      "note_status": "pending_evidence_review",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 1
+    },
+    {
+      "id": "W09-2",
+      "backend_ms": 5126,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 10455,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W09-3",
+      "backend_ms": 5707,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 9350,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 2130,
+          "stop": "stop",
+          "tokens": 103
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 2
+    },
+    {
+      "id": "W09-4",
+      "backend_ms": 5447,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 10938,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W09-5",
+      "backend_ms": 3511,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 7110,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    }
+  ],
+  [
+    {
+      "id": "W10-1",
+      "backend_ms": 1818,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 5399,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W10-2",
+      "backend_ms": 0,
+      "status": "clarify",
+      "backend_status": "clarify",
+      "ms": 3656,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": true,
+      "citations": 0
+    },
+    {
+      "id": "W10-3",
+      "backend_ms": 6985,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 10565,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 4457,
+          "stop": "stop",
+          "tokens": 297
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": true,
+      "citations": 2
+    },
+    {
+      "id": "W10-4",
+      "backend_ms": 10083,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 18503,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 4171,
+          "stop": "stop",
+          "tokens": 242
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 4
+    },
+    {
+      "id": "W10-5",
+      "backend_ms": 6483,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 14922,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W12-1",
+      "backend_ms": 7247,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 10937,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 3702,
+          "stop": "stop",
+          "tokens": 212
+        }
+      ],
+      "note_status": "pending_evidence_review",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 3
+    },
+    {
+      "id": "W12-2",
+      "backend_ms": 2552,
+      "status": "clarify",
+      "backend_status": "clarify",
+      "ms": 11107,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W12-3",
+      "backend_ms": 13070,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 16513,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 4168,
+          "stop": "stop",
+          "tokens": 293
+        },
+        {
+          "ms": 3225,
+          "stop": "stop",
+          "tokens": 195
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 2
+    },
+    {
+      "id": "W12-4",
+      "backend_ms": 8420,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 14402,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 2756,
+          "stop": "stop",
+          "tokens": 170
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 3
+    },
+    {
+      "id": "W12-5",
+      "backend_ms": 6260,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 11867,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W13-1",
+      "backend_ms": 2949,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 6508,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W13-2",
+      "backend_ms": 0,
+      "status": "clarify",
+      "backend_status": "clarify",
+      "ms": 3691,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": true,
+      "citations": 0
+    },
+    {
+      "id": "W13-3",
+      "backend_ms": 3353,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 6941,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": true,
+      "citations": 0
+    },
+    {
+      "id": "W13-4",
+      "backend_ms": 0,
+      "status": "clarify",
+      "backend_status": "clarify",
+      "ms": 3732,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": true,
+      "citations": 0
+    },
+    {
+      "id": "W13-5",
+      "backend_ms": 0,
+      "status": "clarify",
+      "backend_status": "clarify",
+      "ms": 3533,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": true,
+      "citations": 0
+    },
+    {
+      "id": "W14-1",
+      "backend_ms": 6482,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 10175,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 2947,
+          "stop": "stop",
+          "tokens": 208
+        }
+      ],
+      "note_status": "pending_evidence_review",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 6
+    },
+    {
+      "id": "W14-2",
+      "backend_ms": 8436,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 17272,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 2504,
+          "stop": "stop",
+          "tokens": 144
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 2
+    },
+    {
+      "id": "W14-3",
+      "backend_ms": 8151,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 16875,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 3248,
+          "stop": "stop",
+          "tokens": 229
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 5
+    },
+    {
+      "id": "W14-4",
+      "backend_ms": 4824,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 13390,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W14-5",
+      "backend_ms": 4892,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 8857,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    }
+  ],
+  [
+    {
+      "id": "W15-1",
+      "backend_ms": 3030,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 6702,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W15-2",
+      "backend_ms": 6155,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 10115,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 3180,
+          "stop": "stop",
+          "tokens": 116
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": true,
+      "citations": 1
+    },
+    {
+      "id": "W15-3",
+      "backend_ms": 5142,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 11119,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W15-4",
+      "backend_ms": 7011,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 10814,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 2240,
+          "stop": "stop",
+          "tokens": 114
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 4
+    },
+    {
+      "id": "W15-5",
+      "backend_ms": 8907,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 18771,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 3607,
+          "stop": "stop",
+          "tokens": 289
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 4
+    },
+    {
+      "id": "W16-1",
+      "backend_ms": 8007,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 11579,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 4640,
+          "stop": "stop",
+          "tokens": 258
+        }
+      ],
+      "note_status": "pending_evidence_review",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 2
+    },
+    {
+      "id": "W16-2",
+      "backend_ms": 8295,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 16830,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 2872,
+          "stop": "stop",
+          "tokens": 182
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 2
+    },
+    {
+      "id": "W16-3",
+      "backend_ms": 8373,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 12060,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 2785,
+          "stop": "stop",
+          "tokens": 186
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 3
+    },
+    {
+      "id": "W16-4",
+      "backend_ms": 5254,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 13645,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W16-5",
+      "backend_ms": 5732,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 9769,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W17-1",
+      "backend_ms": 1604,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 5247,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W17-2",
+      "backend_ms": 1618,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 5035,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": true,
+      "citations": 0
+    },
+    {
+      "id": "W17-3",
+      "backend_ms": 3908,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 7547,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 2150,
+          "stop": "stop",
+          "tokens": 96
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": true,
+      "citations": 2
+    },
+    {
+      "id": "W17-4",
+      "backend_ms": 2426,
+      "status": "clarify",
+      "backend_status": "clarify",
+      "ms": 8268,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W17-5",
+      "backend_ms": 1508,
+      "status": "clarify",
+      "backend_status": "clarify",
+      "ms": 5026,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W18-1",
+      "backend_ms": 5863,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 9519,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 3734,
+          "stop": "stop",
+          "tokens": 276
+        }
+      ],
+      "note_status": "pending_evidence_review",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 6
+    },
+    {
+      "id": "W18-2",
+      "backend_ms": 8658,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 17131,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 3571,
+          "stop": "stop",
+          "tokens": 265
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 4
+    },
+    {
+      "id": "W18-3",
+      "backend_ms": 7775,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 14355,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 2905,
+          "stop": "stop",
+          "tokens": 124
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 7
+    },
+    {
+      "id": "W18-4",
+      "backend_ms": 8746,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 17217,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 3748,
+          "stop": "stop",
+          "tokens": 314
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 3
+    },
+    {
+      "id": "W18-5",
+      "backend_ms": 13057,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 16605,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 4156,
+          "stop": "stop",
+          "tokens": 312
+        },
+        {
+          "ms": 4088,
+          "stop": "stop",
+          "tokens": 254
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 5
+    },
+    {
+      "id": "W20-1",
+      "backend_ms": 3042,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 6631,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W20-2",
+      "backend_ms": 0,
+      "status": "clarify",
+      "backend_status": "clarify",
+      "ms": 3818,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": true,
+      "citations": 0
+    },
+    {
+      "id": "W20-3",
+      "backend_ms": 0,
+      "status": "clarify",
+      "backend_status": "clarify",
+      "ms": 3523,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": true,
+      "citations": 0
+    },
+    {
+      "id": "W20-4",
+      "backend_ms": 0,
+      "status": "clarify",
+      "backend_status": "clarify",
+      "ms": 3618,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": true,
+      "citations": 0
+    },
+    {
+      "id": "W20-5",
+      "backend_ms": 3075,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 7107,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": true,
+      "citations": 0
+    }
+  ],
+  [
+    {
+      "id": "W23-1",
+      "backend_ms": 1623,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 5223,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W23-2",
+      "backend_ms": 0,
+      "status": "clarify",
+      "backend_status": "clarify",
+      "ms": 3419,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": true,
+      "citations": 0
+    },
+    {
+      "id": "W23-3",
+      "backend_ms": 4076,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 7616,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 2291,
+          "stop": "stop",
+          "tokens": 95
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": true,
+      "citations": 2
+    },
+    {
+      "id": "W23-4",
+      "backend_ms": 5415,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 11155,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 1559,
+          "stop": "stop",
+          "tokens": 49
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W23-5",
+      "backend_ms": 3609,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 7054,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W24-1",
+      "backend_ms": 5054,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 8669,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 2787,
+          "stop": "stop",
+          "tokens": 169
+        }
+      ],
+      "note_status": "pending_evidence_review",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 4
+    },
+    {
+      "id": "W24-2",
+      "backend_ms": 7307,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 15798,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 2931,
+          "stop": "stop",
+          "tokens": 177
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 5
+    },
+    {
+      "id": "W24-3",
+      "backend_ms": 5804,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 14005,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 1965,
+          "stop": "stop",
+          "tokens": 51
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 4
+    },
+    {
+      "id": "W24-4",
+      "backend_ms": 8680,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 17065,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 3923,
+          "stop": "stop",
+          "tokens": 296
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 4
+    },
+    {
+      "id": "W24-5",
+      "backend_ms": 6938,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 15181,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 2514,
+          "stop": "stop",
+          "tokens": 153
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 2
+    },
+    {
+      "id": "W25-1",
+      "backend_ms": 1523,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 5143,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W25-2",
+      "backend_ms": 5469,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 8924,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 3470,
+          "stop": "stop",
+          "tokens": 257
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": true,
+      "citations": 4
+    },
+    {
+      "id": "W25-3",
+      "backend_ms": 1637,
+      "status": "clarify",
+      "backend_status": "clarify",
+      "ms": 7765,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W25-4",
+      "backend_ms": 1473,
+      "status": "clarify",
+      "backend_status": "clarify",
+      "ms": 4843,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W25-5",
+      "backend_ms": 1337,
+      "status": "clarify",
+      "backend_status": "clarify",
+      "ms": 5269,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": false,
+      "citations": 0
+    }
+  ],
+  [
+    {
+      "id": "W26-1",
+      "backend_ms": 1691,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 5453,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W26-2",
+      "backend_ms": 3969,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 7466,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 2173,
+          "stop": "stop",
+          "tokens": 92
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": true,
+      "citations": 1
+    },
+    {
+      "id": "W26-3",
+      "backend_ms": 5326,
+      "status": "clarify",
+      "backend_status": "clarify",
+      "ms": 11683,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 1826,
+          "stop": "stop",
+          "tokens": 63
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W26-4",
+      "backend_ms": 8009,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 11796,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 4318,
+          "stop": "stop",
+          "tokens": 355
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 4
+    },
+    {
+      "id": "W26-5",
+      "backend_ms": 5912,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 14351,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 2293,
+          "stop": "stop",
+          "tokens": 126
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 1
+    },
+    {
+      "id": "W28-1",
+      "backend_ms": 1676,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 5356,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W28-2",
+      "backend_ms": 4885,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 8501,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 2828,
+          "stop": "stop",
+          "tokens": 187
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": true,
+      "citations": 5
+    },
+    {
+      "id": "W28-3",
+      "backend_ms": 3763,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 12227,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W28-4",
+      "backend_ms": 5894,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 9668,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 2506,
+          "stop": "stop",
+          "tokens": 142
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 2
+    },
+    {
+      "id": "W28-5",
+      "backend_ms": 9415,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 13100,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 5144,
+          "stop": "stop",
+          "tokens": 442
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 6
+    },
+    {
+      "id": "W30-1",
+      "backend_ms": 2946,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 6544,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W30-2",
+      "backend_ms": 3008,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 6599,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": true,
+      "citations": 0
+    },
+    {
+      "id": "W30-3",
+      "backend_ms": 3086,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 6840,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": true,
+      "citations": 0
+    },
+    {
+      "id": "W30-4",
+      "backend_ms": 6533,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 10293,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 3326,
+          "stop": "stop",
+          "tokens": 223
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": true,
+      "citations": 3
+    },
+    {
+      "id": "W30-5",
+      "backend_ms": 8634,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 17124,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 3564,
+          "stop": "stop",
+          "tokens": 278
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 4
+    }
+  ],
+  [
+    {
+      "id": "W34-1",
+      "backend_ms": 7778,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 11826,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 3958,
+          "stop": "stop",
+          "tokens": 282
+        }
+      ],
+      "note_status": "pending_evidence_review",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 6
+    },
+    {
+      "id": "W34-2",
+      "backend_ms": 5007,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 13375,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W34-3",
+      "backend_ms": 4519,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 8312,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W34-4",
+      "backend_ms": 7696,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 11286,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 2772,
+          "stop": "stop",
+          "tokens": 204
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 4
+    },
+    {
+      "id": "W34-5",
+      "backend_ms": 5594,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 11573,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W35-1",
+      "backend_ms": 2997,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 6805,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W35-2",
+      "backend_ms": 6024,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 9738,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 2713,
+          "stop": "stop",
+          "tokens": 160
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": true,
+      "citations": 2
+    },
+    {
+      "id": "W35-3",
+      "backend_ms": 5295,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 13903,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W35-4",
+      "backend_ms": 7551,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 11428,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 2666,
+          "stop": "stop",
+          "tokens": 143
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 2
+    },
+    {
+      "id": "W35-5",
+      "backend_ms": 8421,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 12132,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 3029,
+          "stop": "stop",
+          "tokens": 179
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 4
+    },
+    {
+      "id": "W36-1",
+      "backend_ms": 5913,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 9774,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 3645,
+          "stop": "stop",
+          "tokens": 271
+        }
+      ],
+      "note_status": "pending_evidence_review",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 5
+    },
+    {
+      "id": "W36-2",
+      "backend_ms": 6857,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 15266,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 2304,
+          "stop": "stop",
+          "tokens": 105
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 3
+    },
+    {
+      "id": "W36-3",
+      "backend_ms": 6320,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 12762,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 2369,
+          "stop": "stop",
+          "tokens": 126
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 2
+    },
+    {
+      "id": "W36-4",
+      "backend_ms": 7409,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 11147,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 3392,
+          "stop": "stop",
+          "tokens": 251
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 1
+    },
+    {
+      "id": "W36-5",
+      "backend_ms": 6942,
+      "status": "clarify",
+      "backend_status": "clarify",
+      "ms": 10927,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 3008,
+          "stop": "stop",
+          "tokens": 193
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 3
+    }
+  ],
+  [
+    {
+      "id": "W39-1",
+      "backend_ms": 3189,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 7670,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W39-2",
+      "backend_ms": 0,
+      "status": "clarify",
+      "backend_status": "clarify",
+      "ms": 3839,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": true,
+      "citations": 0
+    },
+    {
+      "id": "W39-3",
+      "backend_ms": 0,
+      "status": "clarify",
+      "backend_status": "clarify",
+      "ms": 3955,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": true,
+      "citations": 0
+    },
+    {
+      "id": "W39-4",
+      "backend_ms": 6906,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 10581,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 3429,
+          "stop": "stop",
+          "tokens": 235
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": true,
+      "citations": 6
+    },
+    {
+      "id": "W39-5",
+      "backend_ms": 50464,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 58937,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 22062,
+          "stop": "length",
+          "tokens": 2400
+        },
+        {
+          "ms": 22206,
+          "stop": "length",
+          "tokens": 2400
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W40-1",
+      "backend_ms": 2898,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 6584,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W40-2",
+      "backend_ms": 2840,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 6809,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": true,
+      "citations": 0
+    },
+    {
+      "id": "W40-3",
+      "backend_ms": 0,
+      "status": "clarify",
+      "backend_status": "clarify",
+      "ms": 3914,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": true,
+      "citations": 0
+    },
+    {
+      "id": "W40-4",
+      "backend_ms": 7738,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 11340,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 4262,
+          "stop": "stop",
+          "tokens": 346
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": true,
+      "citations": 3
+    },
+    {
+      "id": "W40-5",
+      "backend_ms": 7984,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 16521,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 3109,
+          "stop": "stop",
+          "tokens": 226
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 3
+    }
+  ],
+  [
+    {
+      "id": "W31-1",
+      "backend_ms": 6398,
+      "status": "clarify",
+      "backend_status": "clarify",
+      "ms": 10076,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 2758,
+          "stop": "stop",
+          "tokens": 193
+        }
+      ],
+      "note_status": "pending_evidence_review",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 5
+    }
+  ],
+  [
+    {
+      "id": "W31-1",
+      "backend_ms": 5178,
+      "status": "clarify",
+      "backend_status": "clarify",
+      "ms": 8830,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 1911,
+          "stop": "stop",
+          "tokens": 193
+        }
+      ],
+      "note_status": "pending_evidence_review",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 5
+    },
+    {
+      "id": "W31-2",
+      "backend_ms": 1704,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 10112,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": true,
+      "citations": 0
+    },
+    {
+      "id": "W31-3",
+      "backend_ms": 0,
+      "status": "clarify",
+      "backend_status": "clarify",
+      "ms": 3464,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": true,
+      "citations": 0
+    },
+    {
+      "id": "W31-4",
+      "backend_ms": 2968,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 6732,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": true,
+      "citations": 0
+    },
+    {
+      "id": "W31-5",
+      "backend_ms": 3369,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 6937,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": true,
+      "citations": 0
+    }
+  ],
+  [
+    {
+      "id": "W21-1",
+      "backend_ms": 5345,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 10279,
+      "can_send": true,
+      "mode": "quiz",
+      "generations": [
+        {
+          "ms": 1724,
+          "stop": "stop",
+          "tokens": 97
+        }
+      ],
+      "note_status": "not_eligible_learning_request",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W21-2",
+      "backend_ms": 4211,
+      "status": "clarify",
+      "backend_status": "clarify",
+      "ms": 8458,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 1996,
+          "stop": "stop",
+          "tokens": 83
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": true,
+      "citations": 2
+    },
+    {
+      "id": "W21-3",
+      "backend_ms": 0,
+      "status": "clarify",
+      "backend_status": "clarify",
+      "ms": 6927,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": true,
+      "citations": 0
+    },
+    {
+      "id": "W21-4",
+      "backend_ms": 0,
+      "status": "clarify",
+      "backend_status": "clarify",
+      "ms": 4568,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": true,
+      "image_route": null,
+      "omitted_context": true,
+      "citations": 0
+    },
+    {
+      "id": "W21-5",
+      "backend_ms": 0,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 3558,
+      "can_send": true,
+      "mode": "quiz",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": true,
+      "citations": 0
+    },
+    {
+      "id": "W09-1",
+      "backend_ms": 4223,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 7862,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 2233,
+          "stop": "stop",
+          "tokens": 103
+        }
+      ],
+      "note_status": "pending_evidence_review",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 1
+    },
+    {
+      "id": "W09-2",
+      "backend_ms": 3375,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 9425,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W09-3",
+      "backend_ms": 5200,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 9073,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 1796,
+          "stop": "stop",
+          "tokens": 103
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 2
+    },
+    {
+      "id": "W09-4",
+      "backend_ms": 3842,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 9755,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W09-5",
+      "backend_ms": 3338,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 7005,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W30-1",
+      "backend_ms": 2849,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 8026,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W30-2",
+      "backend_ms": 2991,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 6985,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": true,
+      "citations": 0
+    },
+    {
+      "id": "W30-3",
+      "backend_ms": 3053,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 6773,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": true,
+      "citations": 0
+    },
+    {
+      "id": "W30-4",
+      "backend_ms": 5670,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 9312,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 2370,
+          "stop": "stop",
+          "tokens": 223
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": true,
+      "citations": 3
+    },
+    {
+      "id": "W30-5",
+      "backend_ms": 7822,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 16465,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 2815,
+          "stop": "stop",
+          "tokens": 278
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": true,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 4
+    },
+    {
+      "id": "W31-1",
+      "backend_ms": 3293,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 6954,
+      "can_send": true,
+      "mode": "recall",
+      "generations": [],
+      "note_status": "not_eligible_learning_request",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W31-2",
+      "backend_ms": 1592,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 5600,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": true,
+      "citations": 0
+    },
+    {
+      "id": "W31-3",
+      "backend_ms": 0,
+      "status": "clarify",
+      "backend_status": "clarify",
+      "ms": 5193,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": true,
+      "citations": 0
+    },
+    {
+      "id": "W31-4",
+      "backend_ms": 2865,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 6394,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": true,
+      "citations": 0
+    },
+    {
+      "id": "W31-5",
+      "backend_ms": 3350,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 6997,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": true,
+      "citations": 0
+    }
+  ],
+  [
+    {
+      "id": "W21-1",
+      "backend_ms": 4935,
+      "status": "answered",
+      "backend_status": "answered",
+      "ms": 9694,
+      "can_send": true,
+      "mode": "quiz",
+      "generations": [
+        {
+          "ms": 1433,
+          "stop": "stop",
+          "tokens": 67
+        }
+      ],
+      "note_status": "not_eligible_learning_request",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W21-2",
+      "backend_ms": 6766,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 10374,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 3022,
+          "stop": "stop",
+          "tokens": 199
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 3
+    },
+    {
+      "id": "W21-3",
+      "backend_ms": 7178,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 15879,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 2875,
+          "stop": "stop",
+          "tokens": 204
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 4
+    },
+    {
+      "id": "W21-4",
+      "backend_ms": 6815,
+      "status": "clarify",
+      "backend_status": "clarify",
+      "ms": 10330,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 2616,
+          "stop": "stop",
+          "tokens": 168
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": true,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 2
+    },
+    {
+      "id": "W21-5",
+      "backend_ms": 3539,
+      "status": "answered",
+      "backend_status": "answered",
+      "ms": 9363,
+      "can_send": true,
+      "mode": "quiz",
+      "generations": [
+        {
+          "ms": 1217,
+          "stop": "stop",
+          "tokens": 51
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": null,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W09-1",
+      "backend_ms": 3314,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 6962,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 1350,
+          "stop": "stop",
+          "tokens": 103
+        }
+      ],
+      "note_status": "pending_evidence_review",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 1
+    },
+    {
+      "id": "W09-2",
+      "backend_ms": 3264,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 9040,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W09-3",
+      "backend_ms": 4726,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 8325,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 1276,
+          "stop": "stop",
+          "tokens": 103
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 2
+    },
+    {
+      "id": "W09-4",
+      "backend_ms": 3605,
+      "status": "insufficient",
+      "backend_status": "insufficient",
+      "ms": 9598,
+      "can_send": true,
+      "mode": "study",
+      "generations": [],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": true,
+      "omitted_context": false,
+      "citations": 0
+    },
+    {
+      "id": "W09-5",
+      "backend_ms": 5969,
+      "status": "partial",
+      "backend_status": "partial",
+      "ms": 9553,
+      "can_send": true,
+      "mode": "study",
+      "generations": [
+        {
+          "ms": 2336,
+          "stop": "stop",
+          "tokens": 140
+        }
+      ],
+      "note_status": "not_eligible_untrusted_history",
+      "note_warning": false,
+      "image_route": false,
+      "omitted_context": false,
+      "citations": 4
+    }
+  ]
+]

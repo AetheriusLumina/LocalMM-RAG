@@ -1,0 +1,606 @@
+[
+  [
+    {
+      "id": "W19-1",
+      "ms": 132074,
+      "backend_ms": 127174,
+      "status": "partial",
+      "local_attempts": 1,
+      "image_route": false,
+      "read_image": false,
+      "load_ms": 103626,
+      "anchor_top5": true,
+      "protected_rewrite": false,
+      "withheld_history": false,
+      "citations": 4,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W19-2",
+      "ms": 34957,
+      "backend_ms": 25914,
+      "status": "clarify",
+      "local_attempts": 1,
+      "image_route": false,
+      "read_image": false,
+      "load_ms": 197,
+      "anchor_top5": null,
+      "protected_rewrite": false,
+      "withheld_history": false,
+      "citations": 0,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W19-3",
+      "ms": 11995,
+      "backend_ms": 8135,
+      "status": "insufficient",
+      "local_attempts": 0,
+      "image_route": true,
+      "read_image": false,
+      "load_ms": null,
+      "anchor_top5": null,
+      "protected_rewrite": false,
+      "withheld_history": false,
+      "citations": 0,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W19-4",
+      "ms": 9062,
+      "backend_ms": 5522,
+      "status": "insufficient",
+      "local_attempts": 0,
+      "image_route": true,
+      "read_image": false,
+      "load_ms": null,
+      "anchor_top5": null,
+      "protected_rewrite": false,
+      "withheld_history": false,
+      "citations": 0,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W19-5",
+      "ms": 9027,
+      "backend_ms": 5519,
+      "status": "insufficient",
+      "local_attempts": 0,
+      "image_route": true,
+      "read_image": false,
+      "load_ms": null,
+      "anchor_top5": null,
+      "protected_rewrite": false,
+      "withheld_history": false,
+      "citations": 0,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W02-1",
+      "ms": 5430,
+      "backend_ms": 1850,
+      "status": "insufficient",
+      "local_attempts": 0,
+      "image_route": true,
+      "read_image": false,
+      "load_ms": null,
+      "anchor_top5": false,
+      "protected_rewrite": false,
+      "withheld_history": false,
+      "citations": 0,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W02-2",
+      "ms": 3310,
+      "backend_ms": 0,
+      "status": "clarify",
+      "local_attempts": 0,
+      "image_route": null,
+      "read_image": false,
+      "load_ms": null,
+      "anchor_top5": false,
+      "protected_rewrite": false,
+      "withheld_history": false,
+      "citations": 0,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W02-3",
+      "ms": 3372,
+      "backend_ms": 0,
+      "status": "clarify",
+      "local_attempts": 0,
+      "image_route": null,
+      "read_image": false,
+      "load_ms": null,
+      "anchor_top5": null,
+      "protected_rewrite": false,
+      "withheld_history": false,
+      "citations": 0,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W02-4",
+      "ms": 5161,
+      "backend_ms": 1696,
+      "status": "insufficient",
+      "local_attempts": 0,
+      "image_route": true,
+      "read_image": false,
+      "load_ms": null,
+      "anchor_top5": null,
+      "protected_rewrite": false,
+      "withheld_history": false,
+      "citations": 0,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W02-5",
+      "ms": 5159,
+      "backend_ms": 1774,
+      "status": "insufficient",
+      "local_attempts": 0,
+      "image_route": true,
+      "read_image": false,
+      "load_ms": null,
+      "anchor_top5": null,
+      "protected_rewrite": false,
+      "withheld_history": false,
+      "citations": 0,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W07-1",
+      "ms": 14218,
+      "backend_ms": 9666,
+      "status": "partial",
+      "local_attempts": 1,
+      "image_route": false,
+      "read_image": false,
+      "load_ms": 194,
+      "anchor_top5": false,
+      "protected_rewrite": false,
+      "withheld_history": false,
+      "citations": 5,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W07-2",
+      "ms": 20678,
+      "backend_ms": 12274,
+      "status": "partial",
+      "local_attempts": 1,
+      "image_route": false,
+      "read_image": false,
+      "load_ms": 198,
+      "anchor_top5": false,
+      "protected_rewrite": false,
+      "withheld_history": false,
+      "citations": 6,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W07-3",
+      "ms": 17182,
+      "backend_ms": 11464,
+      "status": "partial",
+      "local_attempts": 1,
+      "image_route": false,
+      "read_image": false,
+      "load_ms": 194,
+      "anchor_top5": false,
+      "protected_rewrite": false,
+      "withheld_history": false,
+      "citations": 3,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W07-4",
+      "ms": 14492,
+      "backend_ms": 11057,
+      "status": "partial",
+      "local_attempts": 1,
+      "image_route": false,
+      "read_image": false,
+      "load_ms": 206,
+      "anchor_top5": true,
+      "protected_rewrite": false,
+      "withheld_history": false,
+      "citations": 2,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W07-5",
+      "ms": 21723,
+      "backend_ms": 15899,
+      "status": "partial",
+      "local_attempts": 1,
+      "image_route": false,
+      "read_image": false,
+      "load_ms": 198,
+      "anchor_top5": null,
+      "protected_rewrite": false,
+      "withheld_history": false,
+      "citations": 4,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    }
+  ],
+  [
+    {
+      "id": "W19-1",
+      "ms": 30975,
+      "backend_ms": 26945,
+      "status": "partial",
+      "local_attempts": 1,
+      "image_route": false,
+      "read_image": false,
+      "load_ms": 190,
+      "anchor_top5": true,
+      "protected_rewrite": false,
+      "withheld_history": false,
+      "citations": 2,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W19-2",
+      "ms": 17497,
+      "backend_ms": 11054,
+      "status": "clarify",
+      "local_attempts": 1,
+      "image_route": false,
+      "read_image": false,
+      "load_ms": 193,
+      "anchor_top5": null,
+      "protected_rewrite": true,
+      "withheld_history": true,
+      "citations": 0,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W19-3",
+      "ms": 17905,
+      "backend_ms": 14434,
+      "status": "clarify",
+      "local_attempts": 1,
+      "image_route": false,
+      "read_image": false,
+      "load_ms": 196,
+      "anchor_top5": null,
+      "protected_rewrite": true,
+      "withheld_history": true,
+      "citations": 4,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W19-4",
+      "ms": 13975,
+      "backend_ms": 7130,
+      "status": "insufficient",
+      "local_attempts": 0,
+      "image_route": true,
+      "read_image": false,
+      "load_ms": null,
+      "anchor_top5": null,
+      "protected_rewrite": false,
+      "withheld_history": true,
+      "citations": 0,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W19-5",
+      "ms": 9684,
+      "backend_ms": 6159,
+      "status": "clarify",
+      "local_attempts": 1,
+      "image_route": false,
+      "read_image": false,
+      "load_ms": 197,
+      "anchor_top5": null,
+      "protected_rewrite": true,
+      "withheld_history": true,
+      "citations": 7,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W02-1",
+      "ms": 5120,
+      "backend_ms": 1738,
+      "status": "insufficient",
+      "local_attempts": 0,
+      "image_route": true,
+      "read_image": false,
+      "load_ms": null,
+      "anchor_top5": false,
+      "protected_rewrite": false,
+      "withheld_history": false,
+      "citations": 0,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W02-2",
+      "ms": 3459,
+      "backend_ms": 0,
+      "status": "clarify",
+      "local_attempts": 0,
+      "image_route": null,
+      "read_image": false,
+      "load_ms": null,
+      "anchor_top5": false,
+      "protected_rewrite": false,
+      "withheld_history": false,
+      "citations": 0,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W02-3",
+      "ms": 3253,
+      "backend_ms": 0,
+      "status": "clarify",
+      "local_attempts": 0,
+      "image_route": null,
+      "read_image": false,
+      "load_ms": null,
+      "anchor_top5": null,
+      "protected_rewrite": false,
+      "withheld_history": false,
+      "citations": 0,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W02-4",
+      "ms": 5115,
+      "backend_ms": 1732,
+      "status": "insufficient",
+      "local_attempts": 0,
+      "image_route": true,
+      "read_image": false,
+      "load_ms": null,
+      "anchor_top5": null,
+      "protected_rewrite": false,
+      "withheld_history": false,
+      "citations": 0,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W02-5",
+      "ms": 5056,
+      "backend_ms": 1744,
+      "status": "insufficient",
+      "local_attempts": 0,
+      "image_route": true,
+      "read_image": false,
+      "load_ms": null,
+      "anchor_top5": null,
+      "protected_rewrite": false,
+      "withheld_history": false,
+      "citations": 0,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W07-1",
+      "ms": 13658,
+      "backend_ms": 9079,
+      "status": "partial",
+      "local_attempts": 1,
+      "image_route": false,
+      "read_image": false,
+      "load_ms": 192,
+      "anchor_top5": false,
+      "protected_rewrite": false,
+      "withheld_history": false,
+      "citations": 5,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W07-2",
+      "ms": 18993,
+      "backend_ms": 9657,
+      "status": "partial",
+      "local_attempts": 1,
+      "image_route": false,
+      "read_image": false,
+      "load_ms": 196,
+      "anchor_top5": false,
+      "protected_rewrite": false,
+      "withheld_history": true,
+      "citations": 3,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W07-3",
+      "ms": 18813,
+      "backend_ms": 9700,
+      "status": "partial",
+      "local_attempts": 1,
+      "image_route": false,
+      "read_image": false,
+      "load_ms": 195,
+      "anchor_top5": true,
+      "protected_rewrite": false,
+      "withheld_history": true,
+      "citations": 3,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W07-4",
+      "ms": 12231,
+      "backend_ms": 8269,
+      "status": "partial",
+      "local_attempts": 1,
+      "image_route": false,
+      "read_image": false,
+      "load_ms": 194,
+      "anchor_top5": true,
+      "protected_rewrite": false,
+      "withheld_history": true,
+      "citations": 3,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W07-5",
+      "ms": 12570,
+      "backend_ms": 8751,
+      "status": "partial",
+      "local_attempts": 1,
+      "image_route": false,
+      "read_image": false,
+      "load_ms": 191,
+      "anchor_top5": null,
+      "protected_rewrite": false,
+      "withheld_history": true,
+      "citations": 4,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    }
+  ]
+]

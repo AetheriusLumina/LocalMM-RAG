@@ -1,0 +1,571 @@
+{
+  "date": "2026-12-12",
+  "frontend_build_id": "Ilvr5xIosKroEVYGT895E",
+  "desktop_launch": {
+    "containers": 13,
+    "initial": [
+      "exited",
+      "created"
+    ],
+    "begin": "16:11:13",
+    "ready": "16:12:08",
+    "warmSeconds": 1.3946049,
+    "pidReused": true,
+    "healthy": "ready",
+    "duplicateSkipped": true
+  },
+  "keyboard": {
+    "hotkey": "Ctrl+Alt+F10",
+    "event_source": "Windows synthetic key events on interactive desktop",
+    "default_browser_open_receipt": true,
+    "icon_after_update": {
+      "16": {
+        "meanChannelErrorInUnobscuredRegion": 2.55
+      },
+      "32": {
+        "meanChannelErrorInUnobscuredRegion": 2.2
+      },
+      "hotkeyOpenedAfterIconUpdate": true
+    }
+  },
+  "browser_matrix": {
+    "edge": {
+      "browserVersion": "158.0.4370.61",
+      "sizes": [
+        {
+          "w": 1365,
+          "h": 834,
+          "overflow": false,
+          "visibleComposer": true
+        },
+        {
+          "w": 768,
+          "h": 900,
+          "overflow": false,
+          "visibleComposer": true
+        },
+        {
+          "w": 390,
+          "h": 844,
+          "overflow": false,
+          "visibleComposer": true
+        },
+        {
+          "w": 320,
+          "h": 640,
+          "overflow": false,
+          "visibleComposer": true
+        }
+      ],
+      "palettes": [
+        {
+          "key": "mint",
+          "stops": [
+            "#e0efe6",
+            "#f4f1df",
+            "#d7e9ec"
+          ],
+          "text": "rgb(35, 62, 53)",
+          "input": "rgb(35, 62, 53)",
+          "ink": "#233e35",
+          "gradient": true,
+          "minText": 9.247746955725425,
+          "minMuted": 5.276105758041671
+        },
+        {
+          "key": "apricot",
+          "stops": [
+            "#fbe5dc",
+            "#f6e8ca",
+            "#f2e2ea"
+          ],
+          "text": "rgb(81, 47, 51)",
+          "input": "rgb(81, 47, 51)",
+          "ink": "#512f33",
+          "gradient": true,
+          "minText": 9.3345472810959,
+          "minMuted": 5.693257909446657
+        },
+        {
+          "key": "rain",
+          "stops": [
+            "#dfedf5",
+            "#e8e6f6",
+            "#dbece5"
+          ],
+          "text": "rgb(39, 60, 89)",
+          "input": "rgb(39, 60, 89)",
+          "ink": "#273c59",
+          "gradient": true,
+          "minText": 9.100632281931532,
+          "minMuted": 5.5353871002379424
+        },
+        {
+          "key": "pine",
+          "stops": [
+            "#182c2a",
+            "#293c34",
+            "#354139"
+          ],
+          "text": "rgb(230, 242, 217)",
+          "input": "rgb(230, 242, 217)",
+          "ink": "#e6f2d9",
+          "gradient": true,
+          "minText": 9.187233282151675,
+          "minMuted": 6.888286203878035
+        },
+        {
+          "key": "ocean",
+          "stops": [
+            "#1b2941",
+            "#263647",
+            "#293e4a"
+          ],
+          "text": "rgb(225, 237, 255)",
+          "input": "rgb(225, 237, 255)",
+          "ink": "#e1edff",
+          "gradient": true,
+          "minText": 9.435255410181183,
+          "minMuted": 7.188502271266634
+        },
+        {
+          "key": "dusk",
+          "stops": [
+            "#312839",
+            "#443445",
+            "#34304a"
+          ],
+          "text": "rgb(255, 235, 243)",
+          "input": "rgb(255, 235, 243)",
+          "ink": "#ffebf3",
+          "gradient": true,
+          "minText": 10.109906183703137,
+          "minMuted": 7.485260457538226
+        }
+      ],
+      "persisted": true,
+      "historyDetail": true,
+      "browserErrors": []
+    },
+    "chrome": {
+      "browserVersion": "159.0.8154.58",
+      "sizes": [
+        {
+          "w": 1365,
+          "h": 834,
+          "overflow": false,
+          "visibleComposer": true
+        },
+        {
+          "w": 768,
+          "h": 900,
+          "overflow": false,
+          "visibleComposer": true
+        },
+        {
+          "w": 390,
+          "h": 844,
+          "overflow": false,
+          "visibleComposer": true
+        },
+        {
+          "w": 320,
+          "h": 640,
+          "overflow": false,
+          "visibleComposer": true
+        }
+      ],
+      "palettes": [
+        {
+          "key": "mint",
+          "stops": [
+            "#e0efe6",
+            "#f4f1df",
+            "#d7e9ec"
+          ],
+          "text": "rgb(35, 62, 53)",
+          "input": "rgb(35, 62, 53)",
+          "ink": "#233e35",
+          "gradient": true,
+          "minText": 9.247746955725425,
+          "minMuted": 5.276105758041671
+        },
+        {
+          "key": "apricot",
+          "stops": [
+            "#fbe5dc",
+            "#f6e8ca",
+            "#f2e2ea"
+          ],
+          "text": "rgb(81, 47, 51)",
+          "input": "rgb(81, 47, 51)",
+          "ink": "#512f33",
+          "gradient": true,
+          "minText": 9.3345472810959,
+          "minMuted": 5.693257909446657
+        },
+        {
+          "key": "rain",
+          "stops": [
+            "#dfedf5",
+            "#e8e6f6",
+            "#dbece5"
+          ],
+          "text": "rgb(39, 60, 89)",
+          "input": "rgb(39, 60, 89)",
+          "ink": "#273c59",
+          "gradient": true,
+          "minText": 9.100632281931532,
+          "minMuted": 5.5353871002379424
+        },
+        {
+          "key": "pine",
+          "stops": [
+            "#182c2a",
+            "#293c34",
+            "#354139"
+          ],
+          "text": "rgb(230, 242, 217)",
+          "input": "rgb(230, 242, 217)",
+          "ink": "#e6f2d9",
+          "gradient": true,
+          "minText": 9.187233282151675,
+          "minMuted": 6.888286203878035
+        },
+        {
+          "key": "ocean",
+          "stops": [
+            "#1b2941",
+            "#263647",
+            "#293e4a"
+          ],
+          "text": "rgb(225, 237, 255)",
+          "input": "rgb(225, 237, 255)",
+          "ink": "#e1edff",
+          "gradient": true,
+          "minText": 9.435255410181183,
+          "minMuted": 7.188502271266634
+        },
+        {
+          "key": "dusk",
+          "stops": [
+            "#312839",
+            "#443445",
+            "#34304a"
+          ],
+          "text": "rgb(255, 235, 243)",
+          "input": "rgb(255, 235, 243)",
+          "ink": "#ffebf3",
+          "gradient": true,
+          "minText": 10.109906183703137,
+          "minMuted": 7.485260457538226
+        }
+      ],
+      "persisted": true,
+      "historyDetail": true,
+      "browserErrors": []
+    },
+    "firefox": {
+      "browserVersion": "153.0",
+      "sizes": [
+        {
+          "w": 1365,
+          "h": 834,
+          "overflow": false,
+          "visibleComposer": true
+        },
+        {
+          "w": 768,
+          "h": 900,
+          "overflow": false,
+          "visibleComposer": true
+        },
+        {
+          "w": 390,
+          "h": 844,
+          "overflow": false,
+          "visibleComposer": true
+        },
+        {
+          "w": 320,
+          "h": 640,
+          "overflow": false,
+          "visibleComposer": true
+        }
+      ],
+      "palettes": [
+        {
+          "key": "mint",
+          "stops": [
+            "#e0efe6",
+            "#f4f1df",
+            "#d7e9ec"
+          ],
+          "text": "rgb(35, 62, 53)",
+          "input": "rgb(35, 62, 53)",
+          "ink": "#233e35",
+          "gradient": true,
+          "minText": 9.247746955725425,
+          "minMuted": 5.276105758041671
+        },
+        {
+          "key": "apricot",
+          "stops": [
+            "#fbe5dc",
+            "#f6e8ca",
+            "#f2e2ea"
+          ],
+          "text": "rgb(81, 47, 51)",
+          "input": "rgb(81, 47, 51)",
+          "ink": "#512f33",
+          "gradient": true,
+          "minText": 9.3345472810959,
+          "minMuted": 5.693257909446657
+        },
+        {
+          "key": "rain",
+          "stops": [
+            "#dfedf5",
+            "#e8e6f6",
+            "#dbece5"
+          ],
+          "text": "rgb(39, 60, 89)",
+          "input": "rgb(39, 60, 89)",
+          "ink": "#273c59",
+          "gradient": true,
+          "minText": 9.100632281931532,
+          "minMuted": 5.5353871002379424
+        },
+        {
+          "key": "pine",
+          "stops": [
+            "#182c2a",
+            "#293c34",
+            "#354139"
+          ],
+          "text": "rgb(230, 242, 217)",
+          "input": "rgb(230, 242, 217)",
+          "ink": "#e6f2d9",
+          "gradient": true,
+          "minText": 9.187233282151675,
+          "minMuted": 6.888286203878035
+        },
+        {
+          "key": "ocean",
+          "stops": [
+            "#1b2941",
+            "#263647",
+            "#293e4a"
+          ],
+          "text": "rgb(225, 237, 255)",
+          "input": "rgb(225, 237, 255)",
+          "ink": "#e1edff",
+          "gradient": true,
+          "minText": 9.435255410181183,
+          "minMuted": 7.188502271266634
+        },
+        {
+          "key": "dusk",
+          "stops": [
+            "#312839",
+            "#443445",
+            "#34304a"
+          ],
+          "text": "rgb(255, 235, 243)",
+          "input": "rgb(255, 235, 243)",
+          "ink": "#ffebf3",
+          "gradient": true,
+          "minText": 10.109906183703137,
+          "minMuted": 7.485260457538226
+        }
+      ],
+      "persisted": true,
+      "historyDetail": true,
+      "browserErrors": []
+    },
+    "webkit": {
+      "browserVersion": "26.5",
+      "sizes": [
+        {
+          "w": 1365,
+          "h": 834,
+          "overflow": false,
+          "visibleComposer": true
+        },
+        {
+          "w": 768,
+          "h": 900,
+          "overflow": false,
+          "visibleComposer": true
+        },
+        {
+          "w": 390,
+          "h": 844,
+          "overflow": false,
+          "visibleComposer": true
+        },
+        {
+          "w": 320,
+          "h": 640,
+          "overflow": false,
+          "visibleComposer": true
+        }
+      ],
+      "palettes": [
+        {
+          "key": "mint",
+          "stops": [
+            "#e0efe6",
+            "#f4f1df",
+            "#d7e9ec"
+          ],
+          "text": "rgb(35, 62, 53)",
+          "input": "rgb(35, 62, 53)",
+          "ink": "#233e35",
+          "gradient": true,
+          "minText": 9.247746955725425,
+          "minMuted": 5.276105758041671
+        },
+        {
+          "key": "apricot",
+          "stops": [
+            "#fbe5dc",
+            "#f6e8ca",
+            "#f2e2ea"
+          ],
+          "text": "rgb(81, 47, 51)",
+          "input": "rgb(81, 47, 51)",
+          "ink": "#512f33",
+          "gradient": true,
+          "minText": 9.3345472810959,
+          "minMuted": 5.693257909446657
+        },
+        {
+          "key": "rain",
+          "stops": [
+            "#dfedf5",
+            "#e8e6f6",
+            "#dbece5"
+          ],
+          "text": "rgb(39, 60, 89)",
+          "input": "rgb(39, 60, 89)",
+          "ink": "#273c59",
+          "gradient": true,
+          "minText": 9.100632281931532,
+          "minMuted": 5.5353871002379424
+        },
+        {
+          "key": "pine",
+          "stops": [
+            "#182c2a",
+            "#293c34",
+            "#354139"
+          ],
+          "text": "rgb(230, 242, 217)",
+          "input": "rgb(230, 242, 217)",
+          "ink": "#e6f2d9",
+          "gradient": true,
+          "minText": 9.187233282151675,
+          "minMuted": 6.888286203878035
+        },
+        {
+          "key": "ocean",
+          "stops": [
+            "#1b2941",
+            "#263647",
+            "#293e4a"
+          ],
+          "text": "rgb(225, 237, 255)",
+          "input": "rgb(225, 237, 255)",
+          "ink": "#e1edff",
+          "gradient": true,
+          "minText": 9.435255410181183,
+          "minMuted": 7.188502271266634
+        },
+        {
+          "key": "dusk",
+          "stops": [
+            "#312839",
+            "#443445",
+            "#34304a"
+          ],
+          "text": "rgb(255, 235, 243)",
+          "input": "rgb(255, 235, 243)",
+          "ink": "#ffebf3",
+          "gradient": true,
+          "minText": 10.109906183703137,
+          "minMuted": 7.485260457538226
+        }
+      ],
+      "persisted": true,
+      "historyDetail": true,
+      "browserErrors": []
+    }
+  },
+  "rendered_dark_conversation": {
+    "background": "linear-gradient(115deg, color(srgb 0.272166 0.234676 0.283927), color(srgb 0.172784 0.161922 0.203882))",
+    "text": "rgb(255, 235, 243)",
+    "answerText": "rgb(255, 235, 243)"
+  },
+  "system_current_browsers": {
+    "edge": {
+      "version": "158.0.4370.61",
+      "viewport_widths": [
+        1365,
+        768,
+        390,
+        320
+      ],
+      "palettes": 6,
+      "historyDetail": true,
+      "errors": []
+    },
+    "chrome": {
+      "version": "159.0.8154.58",
+      "viewport_widths": [
+        1365,
+        768,
+        390,
+        320
+      ],
+      "palettes": 6,
+      "historyDetail": true,
+      "errors": []
+    },
+    "firefox": {
+      "version": "153.0",
+      "viewport_widths": [
+        1365,
+        768,
+        390,
+        320
+      ],
+      "palettes": 6,
+      "historyDetail": true,
+      "errors": []
+    },
+    "webkit": {
+      "version": "26.5",
+      "viewport_widths": [
+        1365,
+        768,
+        390,
+        320
+      ],
+      "palettes": 6,
+      "historyDetail": true,
+      "errors": []
+    }
+  },
+  "final_page_copy_regression": {
+    "realCancelledDelivery": true,
+    "actionLabels": [
+      "复制"
+    ],
+    "copyCount": 1,
+    "regenCount": 0,
+    "copiedIncludesAnswer": true,
+    "workflowRequestsSent": 1,
+    "additionalControlledRequestsAborted": 0
+  }
+}

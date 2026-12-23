@@ -1,0 +1,20 @@
+[
+  {
+    "key": "A",
+    "title": "天气学分析基础",
+    "pages": 266,
+    "bytes": 49224165,
+    "sha256": "4d6f38e10590feb9af8ece7aff0815f5da68f09a89866df473bd506a72668824",
+    "chunks": 940,
+    "searchable": 637
+  },
+  {
+    "key": "B",
+    "title": "天气学原理和方法 第4版",
+    "pages": 661,
+    "bytes": 180162495,
+    "sha256": "d51f18c2d966bdf020ab01be97c6efe2ae0891cd30e813dd71f921a2355b4472",
+    "chunks": 2026,
+    "searchable": 1351
+  }
+]

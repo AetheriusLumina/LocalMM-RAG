@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>LocalMM-RAG · 124 版操作记录</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f7fa;color:#173042;font:16px/1.75 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1180px;margin:auto;padding:36px 5vw 62px}nav,header{display:flex;align-items:center;gap:14px;flex-wrap:wrap}a{color:#155e69;text-underline-offset:5px}nav{font-size:14px;justify-content:space-between}nav strong{letter-spacing:.12em}h1{font-size:clamp(31px,5vw,48px);letter-spacing:-.02em;line-height:1.3;margin:35px 0 10px}h2{font-size:22px;margin:30px 0 14px}h3{font-size:18px;margin:0}p{margin:10px 0}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(295px,100%),1fr));gap:14px}article,aside{background:white;border:1px solid #d9e4e9;border-radius:15px;padding:20px}article{display:flex;flex-direction:column}article p{flex:1;font-size:15px;color:#314955}b{min-width:35px;text-align:center;background:#def1ed;color:#215a54;font-variant-numeric:tabular-nums;border-radius:8px}article:nth-child(3n+2) b{background:#e6edfb;color:#315683}article:nth-child(3n) b{background:#f3e8d7;color:#77511c}small{color:#486477}aside{background:#eaf3f4;padding:14px 22px;margin-top:20px}li{margin:8px 0}footer{margin-top:25px}@media(max-width:660px){main{padding:20px 5vw 40px}article{padding:16px}}
+</style>
+<main><nav><strong>LOCALMM-RAG　/　V4 · 124</strong><a href="results-123.html">查看第三阶段原始评测</a></nav><h1>从打开软件到下次复习</h1><p>2026 年 12 月 23 日　·　Windows 单机　·　Edge 真实登录　·　原创样例</p>
+<aside><p>27 项操作逐一验证，涵盖 124c 至 124e。网页、实际模型、受控故障与静态检查分开列出。软件流程可以走通，回答仍可能有误。</p><p>原来前端 748 项中有 8 项失败。修复正文和代码块加载后，原条件下 58 个文件、749 项全部通过，新增 1 项检验仅本地设置。复制修正后单独复测 9 个文件、147 项，全部通过，其中新增 1 项复制内容检查。两个批次有重叠，不能相加。测试输出含 React 与 KaTeX 的非阻断提示。范围为项目聊天页、基础聊天、输入、回答和公式显示。</p><p>后端按测试名去重后通过 1,372 项，其中 10 项由 Linux 补齐。</p></aside>
+<h2>使用中看到了什么</h2><section><article><header><b>01</b><h3>启动和复用</h3></header><p>五个验收容器及后端停机后，用临时快捷键启动到打开浏览器用时 38.06 秒。另一次停两个容器和后端，图标启动用时 13.33 秒。再点用时 1.59 秒，进程号相同。</p><small>Windows 实机　·　启动记录 A</small></article>
+<article><header><b>02</b><h3>主题和窄屏</h3></header><p>登录后切换六种渐变，读到六种对应文字色。刷新保留选择。385 × 790 窗口输入三行，文字区可用高度与内容均为 85 像素，按钮未遮挡。</p><small>网页　·　外观 B</small></article>
+<article><header><b>03</b><h3>空库和首份 PDF</h3></header><p>空库提问显示先上传并选书。原创 PDF 从解析、建索引到就绪，含网页刷新共 29.56 秒。</p><small>网页　·　导入 C</small></article>
+<article><header><b>04</b><h3>四种资料的细节</h3></header><p>首批 Markdown、Word、CSV 分别用时 11.82、8.18、6.34 秒。另做表格、脚注、上下标样例。Word 和 Markdown 索引保留表头单位、脚注和空单元格，CSV 的空值未填成零。Word 原件下载一致。</p><small>网页＋索引　·　导入 C、结构 D</small></article>
+<article><header><b>05</b><h3>同名版本与删除</h3></header><p>用相同标题上传不同内容，产生两个独立版本，链接分别匹配原文件。先取消删除，两版都保留。确认删除新版后，新版返回 404，旧版返回 200 且字节仍一致，清理队列为空。</p><small>网页＋原件　·　版本 E</small></article>
+<article><header><b>06</b><h3>提问范围</h3></header><p>单份、两份、调换顺序、恢复默认再刷新，实际发送版本数量依次为 1、2、2、0。空列表表示全部已启用资料。开始前取消的请求中，另核对了五份资料的标识及版本。</p><small>网页＋实际请求　·　范围 F</small></article>
+<article><header><b>07</b><h3>本场文档</h3></header><p>同场提交 PDF、DOCX 和 Markdown，三份均就绪。实问能找到英文文档的五分钟条件。下一场未发送文档标识。第二个账号读不到文档，本场内容没有自动变成跨场笔记。</p><small>网页＋实际请求　·　临时 G</small></article>
+<article><header><b>08</b><h3>上传图与原页</h3></header><p>仅本地、允许协同各跑上传图和原页两种情形。两次用户图片摘要均匹配，两次原页均匹配 PDF 第 1 页。本机读图，未向在线端交付图片。允许协同的原页题最终提示证据不足，保留这个回答缺口。</p><small>网页＋输入核对　·　读图 H</small></article>
+<article><header><b>09</b><h3>公式与原件</h3></header><p>真实回答显示行内式、独立公式和下标，PDF 原件字节一致。另用固定文本检查行内上标、下标和独立公式。开启单美元公式选项后，从只显示 1 式变成 3 式均正确排版，无解析错误。</p><small>网页＋显示用例　·　公式 I</small></article>
+<article><header><b>10</b><h3>换资料后追问</h3></header><p>先追问和改条件，再切到另一份资料。旧消息数降为 0，模糊指代触发澄清。同一组资料调换顺序后保留对话。改口题本地模型未正确反转运算，保留内容问题。</p><small>网页＋实际请求　·　范围 F</small></article>
+<article><header><b>11</b><h3>仅本地回答</h3></header><p>可显式勾选仅本地，刷新后仍为关闭在线答题。缺少支持时给出待核或不足提示。核对该模式下发送参数以及生成记录，没有在线答题请求。</p><small>网页＋调用记录　·　范围 F、设置 J</small></article>
+<article><header><b>12</b><h3>本地草稿与在线定稿</h3></header><p>原创双站问题先由 Qwen 起草，随后 Codex 接收问题与选中原文。回执显示两段定稿均交付，未拦截、未漏绑引用。差值与单位保留，但对能否直接比较给出了更保守的判断。全过程 27.53 秒。</p><small>真实协同　·　协同 K</small></article>
+<article><header><b>13</b><h3>资料限制与公开查证</h3></header><p>选定单份资料时，两种问法都留在该范围。改用默认范围后，要求只用资料的题没有外链，普通概念题显示独立的公开资料说明。两条网址匹配工具结果，未观察到逐页打开。</p><small>真实协同　·　查证 L</small></article>
+<article><header><b>14</b><h3>模型与额度</h3></header><p>模型目录返回 6 项。换型号和推理强度后刷新，保留选择，未用替换型号计入答题。模拟目录不可用后显示仅本地，恢复后刷新成功。额度初查和刷新均为 200，缺值标未提供。</p><small>网页　·　设置 J</small></article>
+<article><header><b>15</b><h3>故障和恢复</h3></header><p>实际回答期间首次进度查询返回模拟的 503，第二次查询后仍交付。超时、额度耗尽和连接中断走受控故障测试，检查草稿标识、终止重试与等待退出。未实际耗尽账号额度。</p><small>混合验证　·　停止 M、故障 N</small></article>
+<article><header><b>16</b><h3>停止前后</h3></header><p>开始前取消，延迟到达后返回已取消且无新推理。生成中停止后可以继续提问。下一题正常完成后再发取消，仍返回已完成。未确认退出时继续阻止冲突请求。</p><small>网页＋后端　·　停止 M</small></article>
+<article><header><b>17</b><h3>查看与下载笔记</h3></header><p>用真实问答产生草稿。下载返回 200，正文与详情一致，包含原问题、版本及草稿标识。含历史消息的追问提示未自动保存。</p><small>网页　·　笔记 O</small></article>
+<article><header><b>18</b><h3>纠错、撤回与恢复</h3></header><p>换问法找回同一草稿，标错后不再推荐，撤回后仍不推荐。填写说明恢复推荐后重新找到，操作记录递增到第 3 版，原文未被重写。</p><small>网页　·　笔记 O</small></article>
+<article><header><b>19</b><h3>两账号与未登录访问</h3></header><p>已配对账号的六个读请求成功。另一个普通账号的十个资料与控制请求均被拒绝，历史列表及详情均不可读。未登录六个入口返回 401，裸后端原件地址返回 403。</p><small>网页＋接口　·　权限 P</small></article>
+<article><header><b>20</b><h3>干净导出</h3></header><p>从 444 份已审查文件重建导出目录。逐文件检查 SHA-256、私有标记、许可和相对链接。导出文件包括代码、文档和脱敏结果，不含当前账号、原始运行日志或私人资料。</p><small>文件校验　·　导出 Q</small></article>
+<article><header><b>21</b><h3>复制与重新生成</h3></header><p>修正前复制会带出内部状态标记。修正后实测复制的 1,064 个字符与去掉标记、统一换行的原正文一致。重新生成发出新请求，原答仍在，两个回答复制时均无标记。开新对话清空。</p><small>网页　·　复制 R</small></article>
+<article><header><b>22</b><h3>本场原话与历史</h3></header><p>搜索并选择第一轮作为追问焦点，下一次清除后不再指定焦点。保留正常短对话窗口。历史两页共 40 条，顺序与登录接口一致，另核对一场 7 条问答的内容及顺序。</p><small>网页＋接口　·　历史 S</small></article>
+<article><header><b>23</b><h3>只发图片</h3></header><p>先选图，点文件名核对预览，移除再添加，留空发送。页面生成通用读图请求，本机收到的原图一致。新场不再附图，后续原页请求不含旧附件。</p><small>网页＋输入核对　·　读图 H</small></article>
+<article><header><b>24</b><h3>导入失败后修复</h3></header><p>引用缺失图片的文档连续两次失败。把缺图补进文档后，沿用原标题重新上传，留下两条失败、一条就绪。能问的只有修复版，下载逐字节匹配。</p><small>网页＋原件　·　导入 C、修复 T</small></article>
+<article><header><b>25</b><h3>一题多个要求</h3></header><p>同一问题分别走本地与协同，拆开检查可比条件、计算、单位、出处。本地给出差值和依据，协同定稿保留差值与单位，对条件更保守。一次复核后结束。没有把两种答法判作同等正确。</p><small>网页＋真实协同　·　范围 F、协同 K</small></article>
+<article><header><b>26</b><h3>新会话复习</h3></header><p>无关资料范围未命中，原范围能找回，撤回后找不到，恢复后能找回。用新会话模拟复习，不改时间。历史只读，旧附件不自动续传，生成式压缩默认关闭。</p><small>网页　·　笔记 O</small></article>
+<article><header><b>27</b><h3>本机重启与依赖</h3></header><p>核对已有模型、目录、端口和私有配置。启动器按配置恢复解析、嵌入、生成、网页和后端，重新登录完成问答。只验证这台电脑，未另机安装。</p><small>Windows 实机　·　启动记录 A</small></article></section>
+<h2>仍需说明的地方</h2><ul><li>第一次构建因内存不足中断，后续降低同时执行的任务数量，并分开运行打包和高占用模型。没有换显卡或下载更大的模型。</li><li>同时做临时导入和停止验证时，后端忙碌返回 503。等上一个任务结束后单独复测，延迟到达的请求没有进入推理。实际产品同一时间仍只能处理一个占用显卡的任务。</li><li>一次临时文件检查没有及时读到状态。按文件标识复查三份均已就绪，随后完整重传并验证。另一次重试检查误取了同标题的旧失败任务，最终按新版本和文件字节确认成功。</li><li>原页问题在允许协同的一次试验中已经本机读图，但复核没有给出可核验结论。面积单位、改变相减顺序、比较条件也出现未答或解释不准确。这些现象保留在工程观察中，未改动第三阶段答案和分数。</li><li>相同标题但内容不同的文件会新增独立材料。删除一份资料不会清除聊天或笔记中的历史文字。账号隔离限一位资料所有者和可信本机，不代表公共多用户服务。</li><li>公开资料引用只证明来源链接与工具返回值相符。检查时没有独立打开两个网页，也没有统计新的问答准确率。</li><li>对照剪贴板时只统一换行和去掉约定的末尾状态标记。固定公式样本仅在本机浏览器替换显示内容，未写入知识库、未当作模型回答或解题结果。</li></ul>
+<footer><a href="ENGINEERING-124.md">查看方法和复查说明</a>　·　<a href="../../docs/architecture/index.html">打开运行机制图</a></footer></main></html>

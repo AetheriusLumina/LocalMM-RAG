@@ -1,0 +1,10 @@
+# Build from the already verified standalone artifact; original Dify image stays immutable.
+FROM langgenius/dify-web:1.17.1
+USER root
+COPY --chown=1001:1001 web/.next/standalone/ /app/targets/localmm-next/
+COPY --chown=1001:1001 web/.next/static/ /app/targets/localmm-next/web/.next/static/
+COPY --chown=1001:1001 web/public/ /app/targets/localmm-next/web/public/
+RUN sed 's|/app/targets/next/|/app/targets/localmm-next/|g' /app/entrypoint.sh > /app/localmm-entrypoint.sh
+ENV EXPERIMENTAL_ENABLE_VINEXT=false
+USER dify
+ENTRYPOINT ["/bin/sh", "/app/localmm-entrypoint.sh"]

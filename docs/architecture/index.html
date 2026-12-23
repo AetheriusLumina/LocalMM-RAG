@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LocalMM-RAG · 一次学习的内部流程</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#1a3343;background:#f4f6f7;font:17px/1.72 system-ui,'Microsoft YaHei',sans-serif}
+main{max-width:1560px;padding:36px clamp(14px,4vw,56px) 60px;margin:auto}h1,h2,p{margin:0 0 12px}h1{font-size:clamp(26px,3vw,46px);line-height:1.32}h2{font-size:24px;margin-top:30px}a{color:#105f5e;text-underline-offset:4px}header{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;color:#456374;margin-bottom:21px}nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:14px 0}button{cursor:pointer;border:1px solid #aec4c7;border-radius:9px;color:#144b50;background:white;padding:9px 15px;font:inherit}button[aria-pressed=true]{background:#174a4b;color:#fff}figure{overflow:auto;border-radius:16px;border:1px solid #ccd9dd;margin:0}svg{display:block;width:100%;height:auto;min-width:1050px}figure.large svg{min-width:1780px}svg [data-node]{cursor:pointer}svg [data-node]:is(:hover,:focus) rect{stroke-opacity:1;stroke-width:4}
+section{display:grid;gap:15px;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));align-items:start}details{background:#fff;border-top:5px solid var(--bar);border-radius:12px;padding:16px 19px;min-width:0;box-shadow:0 2px 6px #2334350c}summary{font-size:19px;font-weight:650;cursor:pointer}summary span{display:block;color:#526779;font-size:15px;font-weight:500;margin:6px 0 0}details:target{outline:3px solid #7a5c35;outline-offset:2px}details div{margin-top:15px;padding-top:12px;border-top:1px solid #dde4e6}code{font:14px/1.5 Consolas,monospace;overflow-wrap:anywhere}small{color:#47616c;font-size:15px}footer{margin-top:36px}button:focus-visible,summary:focus-visible{outline:3px solid #8c622b}
+@media print{nav{display:none}svg{min-width:0!important}details{break-inside:avoid}figure{break-inside:avoid}}
+</style><main id="top"><header><b>LocalMM-RAG　/　V4　·　124</b><a href="runtime.svg">打开可编辑的矢量原图 ↗</a></header>
+<h1>学生问一句，系统怎样找到依据？</h1>
+<p>点图里的方框，下方会展开对应的处理步骤和代码。第一排往右，第二排往左。第三排按条件选路，最后一排把答案、原文与复习串起来。</p>
+<nav><button id="wide" aria-pressed="false">放大图中文字</button><button id="open">展开全部步骤</button><button id="close">收起全部</button><a href="#extra">查看纠错与记忆</a></nav>
+<figure tabindex="0" aria-label="运行图，可左右滚动"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1780 1250" width="1780" height="1250" role="group" aria-labelledby="title desc">
+<title id="title">LocalMM-RAG V4 · 从选书到下一次复习</title>
+<desc id="desc">先沿第一排向右，再沿第二排向左。依据风险和权限分支处理，最终回到出处和复习笔记。虚线为下一轮反馈。</desc>
+<defs><marker id="go" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path fill="#496274" d="M0 0 10 5 0 10 2 5Z"/></marker><marker id="back" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path fill="#926045" d="M0 0 10 5 0 10 2 5Z"/></marker></defs>
+<rect width="100%" height="100%" rx="24" fill="#fafbfc"/>
+<g font-family="Microsoft YaHei UI, PingFang SC, Noto Sans CJK SC, sans-serif" fill="#192f43">
+<text x="61" y="73" font-size="43" text-anchor="start" font-weight="700" fill="#172e43">LocalMM-RAG   /   从选书到下一次复习</text>
+<text x="1704" y="69" font-size="25" text-anchor="end" font-weight="500" fill="#4d646f">V4   ·   124 版       实线走本轮，虚线回到下一轮</text>
+<path d="M422 205 H482" fill="none" stroke="#496274" stroke-width="3.2" stroke-linejoin="round"  marker-end="url(#go)"/>
+<path d="M850 205 H910" fill="none" stroke="#496274" stroke-width="3.2" stroke-linejoin="round"  marker-end="url(#go)"/>
+<path d="M1278 205 H1338" fill="none" stroke="#496274" stroke-width="3.2" stroke-linejoin="round"  marker-end="url(#go)"/>
+<path d="M488 465 H428" fill="none" stroke="#496274" stroke-width="3.2" stroke-linejoin="round"  marker-end="url(#go)"/>
+<path d="M916 465 H856" fill="none" stroke="#496274" stroke-width="3.2" stroke-linejoin="round"  marker-end="url(#go)"/>
+<path d="M1344 465 H1284" fill="none" stroke="#496274" stroke-width="3.2" stroke-linejoin="round"  marker-end="url(#go)"/>
+<path d="M422 1005 H482" fill="none" stroke="#496274" stroke-width="3.2" stroke-linejoin="round"  marker-end="url(#go)"/>
+<path d="M850 1005 H910" fill="none" stroke="#496274" stroke-width="3.2" stroke-linejoin="round"  marker-end="url(#go)"/>
+<path d="M1278 1005 H1338" fill="none" stroke="#496274" stroke-width="3.2" stroke-linejoin="round"  marker-end="url(#go)"/>
+<path d="M1525 292 V372" fill="none" stroke="#496274" stroke-width="3.2" stroke-linejoin="round"  marker-end="url(#go)"/>
+<path d="M241 378 V334 H1097 V372" fill="none" stroke="#926045" stroke-width="3.2" stroke-linejoin="round" stroke-dasharray="10 8" marker-end="url(#back)"/>
+<rect x="455" y="308" width="432" height="50" rx="25" fill="#fbf1e9"/><text x="671" y="342" font-size="25" text-anchor="middle" font-weight="600" fill="#87533b">证据不足时，在预算内补查</text>
+<path d="M241 552 V600 H1097 V644" fill="none" stroke="#496274" stroke-width="3.2" stroke-linejoin="round"  marker-end="url(#go)"/>
+<path d="M241 600 V644" fill="none" stroke="#496274" stroke-width="3.2" stroke-linejoin="round"  marker-end="url(#go)"/>
+<path d="M669 600 V644" fill="none" stroke="#496274" stroke-width="3.2" stroke-linejoin="round"  marker-end="url(#go)"/>
+<path d="M1186 552 V600 H1525 V644" fill="none" stroke="#496274" stroke-width="3.2" stroke-linejoin="round"  marker-end="url(#go)"/>
+<text x="287" y="587" font-size="23" text-anchor="start" font-weight="600" fill="#415e6f">按风险和授权选路</text>
+<text x="1436" y="583" font-size="23" text-anchor="start" font-weight="600" fill="#415e6f">专项分流</text>
+<path d="M1525 824 V868 H241 V912" fill="none" stroke="#496274" stroke-width="3.2" stroke-linejoin="round"  marker-end="url(#go)"/>
+<path d="M241 824 V868" fill="none" stroke="#496274" stroke-width="3.2" stroke-linejoin="round"  />
+<path d="M669 824 V868" fill="none" stroke="#496274" stroke-width="3.2" stroke-linejoin="round"  />
+<path d="M1097 824 V868" fill="none" stroke="#496274" stroke-width="3.2" stroke-linejoin="round"  />
+<circle cx="241" cy="868" r="5.4" fill="#496274"/><circle cx="669" cy="868" r="5.4" fill="#496274"/><circle cx="1097" cy="868" r="5.4" fill="#496274"/><circle cx="1525" cy="868" r="5.4" fill="#496274"/><path d="M1706 1005 H1744 V205 H1712" fill="none" stroke="#926045" stroke-width="3.2" stroke-linejoin="round" stroke-dasharray="10 8" marker-end="url(#back)"/>
+<g id="n1" data-node="1" tabindex="0" role="button" aria-label="展开导入与解析"><rect x="60" y="118" width="362" height="174" rx="20" fill="#e1eef9" stroke="#27618e" stroke-width="1.3" stroke-opacity=".38"/>
+<text x="80" y="167" font-size="26" text-anchor="start" font-weight="700" fill="#27618e">01</text>
+<text x="128" y="168" font-size="31" text-anchor="start" font-weight="700" fill="#172e43">导入与解析</text>
+<text x="80" y="218" font-size="24" text-anchor="start" font-weight="500" fill="#30495b">读正文、图表与公式</text>
+<text x="80" y="264" font-size="24" text-anchor="start" font-weight="650" fill="#27618e">MinerU · 结构解析</text>
+</g>
+<g id="n2" data-node="2" tabindex="0" role="button" aria-label="展开建立本机索引"><rect x="488" y="118" width="362" height="174" rx="20" fill="#e1eef9" stroke="#27618e" stroke-width="1.3" stroke-opacity=".38"/>
+<text x="508" y="167" font-size="26" text-anchor="start" font-weight="700" fill="#27618e">02</text>
+<text x="556" y="168" font-size="31" text-anchor="start" font-weight="700" fill="#172e43">建立本机索引</text>
+<text x="508" y="218" font-size="24" text-anchor="start" font-weight="500" fill="#30495b">保留来源、版本与页序</text>
+<text x="508" y="264" font-size="24" text-anchor="start" font-weight="650" fill="#27618e">分块 · BGE-M3</text>
+</g>
+<g id="n3" data-node="3" tabindex="0" role="button" aria-label="展开选范围并提问"><rect x="916" y="118" width="362" height="174" rx="20" fill="#e1eef9" stroke="#27618e" stroke-width="1.3" stroke-opacity=".38"/>
+<text x="936" y="167" font-size="26" text-anchor="start" font-weight="700" fill="#27618e">03</text>
+<text x="984" y="168" font-size="31" text-anchor="start" font-weight="700" fill="#172e43">选范围并提问</text>
+<text x="936" y="218" font-size="24" text-anchor="start" font-weight="500" fill="#30495b">选书、附图或临时文档</text>
+<text x="936" y="264" font-size="24" text-anchor="start" font-weight="650" fill="#27618e">Dify · Python</text>
+</g>
+<g id="n4" data-node="4" tabindex="0" role="button" aria-label="展开理解本轮任务"><rect x="1344" y="118" width="362" height="174" rx="20" fill="#e1eef9" stroke="#27618e" stroke-width="1.3" stroke-opacity=".38"/>
+<text x="1364" y="167" font-size="26" text-anchor="start" font-weight="700" fill="#27618e">04</text>
+<text x="1412" y="168" font-size="31" text-anchor="start" font-weight="700" fill="#172e43">理解本轮任务</text>
+<text x="1364" y="218" font-size="24" text-anchor="start" font-weight="500" fill="#30495b">追问、改口或换话题</text>
+<text x="1364" y="264" font-size="24" text-anchor="start" font-weight="650" fill="#27618e">上下文解析 · 题设提取</text>
+</g>
+<g id="n5" data-node="5" tabindex="0" role="button" aria-label="展开分书双路检索"><rect x="1344" y="378" width="362" height="174" rx="20" fill="#dcefe9" stroke="#146054" stroke-width="1.3" stroke-opacity=".38"/>
+<text x="1364" y="427" font-size="26" text-anchor="start" font-weight="700" fill="#146054">05</text>
+<text x="1412" y="428" font-size="31" text-anchor="start" font-weight="700" fill="#172e43">分书双路检索</text>
+<text x="1364" y="478" font-size="24" text-anchor="start" font-weight="500" fill="#30495b">分别找关键词与近义段落</text>
+<text x="1364" y="524" font-size="24" text-anchor="start" font-weight="650" fill="#146054">BM25 · BGE-M3</text>
+</g>
+<g id="n6" data-node="6" tabindex="0" role="button" aria-label="展开重排与补证"><rect x="916" y="378" width="362" height="174" rx="20" fill="#dcefe9" stroke="#146054" stroke-width="1.3" stroke-opacity=".38"/>
+<text x="936" y="427" font-size="26" text-anchor="start" font-weight="700" fill="#146054">06</text>
+<text x="984" y="428" font-size="31" text-anchor="start" font-weight="700" fill="#172e43">重排与补证</text>
+<text x="936" y="478" font-size="24" text-anchor="start" font-weight="500" fill="#30495b">去重，补定义、图页和条件</text>
+<text x="936" y="524" font-size="24" text-anchor="start" font-weight="650" fill="#146054">Qwen3-Reranker</text>
+</g>
+<g id="n7" data-node="7" tabindex="0" role="button" aria-label="展开本机起草"><rect x="488" y="378" width="362" height="174" rx="20" fill="#dcefe9" stroke="#146054" stroke-width="1.3" stroke-opacity=".38"/>
+<text x="508" y="427" font-size="26" text-anchor="start" font-weight="700" fill="#146054">07</text>
+<text x="556" y="428" font-size="31" text-anchor="start" font-weight="700" fill="#172e43">本机起草</text>
+<text x="508" y="478" font-size="24" text-anchor="start" font-weight="500" fill="#30495b">结合题设写出有据的解释</text>
+<text x="508" y="524" font-size="24" text-anchor="start" font-weight="650" fill="#146054">Qwen3.5-9B · Ollama</text>
+</g>
+<g id="n8" data-node="8" tabindex="0" role="button" aria-label="展开判断本地稿风险"><rect x="60" y="378" width="362" height="174" rx="20" fill="#fcf0d9" stroke="#89531d" stroke-width="1.3" stroke-opacity=".38"/>
+<text x="80" y="427" font-size="26" text-anchor="start" font-weight="700" fill="#89531d">08</text>
+<text x="128" y="428" font-size="31" text-anchor="start" font-weight="700" fill="#172e43">判断本地稿风险</text>
+<text x="80" y="478" font-size="24" text-anchor="start" font-weight="500" fill="#30495b">查数字、条件、漏答和引文</text>
+<text x="80" y="524" font-size="24" text-anchor="start" font-weight="650" fill="#89531d">证据匹配 · 规则判断</text>
+</g>
+<g id="n9" data-node="9" tabindex="0" role="button" aria-label="展开依据够用"><rect x="60" y="650" width="362" height="174" rx="20" fill="#dcefe9" stroke="#146054" stroke-width="1.3" stroke-opacity=".38"/>
+<text x="80" y="699" font-size="26" text-anchor="start" font-weight="700" fill="#146054">09</text>
+<text x="128" y="700" font-size="31" text-anchor="start" font-weight="700" fill="#172e43">依据够用</text>
+<text x="80" y="750" font-size="24" text-anchor="start" font-weight="500" fill="#30495b">保留有据的本地回答</text>
+<text x="80" y="796" font-size="24" text-anchor="start" font-weight="650" fill="#146054">本机交付</text>
+</g>
+<g id="n10" data-node="10" tabindex="0" role="button" aria-label="展开有疑点且获准"><rect x="488" y="650" width="362" height="174" rx="20" fill="#eae7fa" stroke="#52448b" stroke-width="1.3" stroke-opacity=".38"/>
+<text x="508" y="699" font-size="26" text-anchor="start" font-weight="700" fill="#52448b">10</text>
+<text x="556" y="700" font-size="31" text-anchor="start" font-weight="700" fill="#172e43">有疑点且获准</text>
+<text x="508" y="750" font-size="24" text-anchor="start" font-weight="500" fill="#30495b">原问、必要题设与文字摘录</text>
+<text x="508" y="796" font-size="24" text-anchor="start" font-weight="650" fill="#52448b">Codex CLI 定稿</text>
+</g>
+<g id="n11" data-node="11" tabindex="0" role="button" aria-label="展开缺证或调用受限"><rect x="916" y="650" width="362" height="174" rx="20" fill="#f8e5e9" stroke="#873e5e" stroke-width="1.3" stroke-opacity=".38"/>
+<text x="936" y="699" font-size="26" text-anchor="start" font-weight="700" fill="#873e5e">11</text>
+<text x="984" y="700" font-size="31" text-anchor="start" font-weight="700" fill="#172e43">缺证或调用受限</text>
+<text x="936" y="750" font-size="24" text-anchor="start" font-weight="500" fill="#30495b">澄清、留待核稿或说明不足</text>
+<text x="936" y="796" font-size="24" text-anchor="start" font-weight="650" fill="#873e5e">权限 · 时间与故障处理</text>
+</g>
+<g id="n12" data-node="12" tabindex="0" role="button" aria-label="展开专项请求"><rect x="1344" y="650" width="362" height="174" rx="20" fill="#e1eef9" stroke="#27618e" stroke-width="1.3" stroke-opacity=".38"/>
+<text x="1364" y="699" font-size="26" text-anchor="start" font-weight="700" fill="#27618e">12</text>
+<text x="1412" y="700" font-size="31" text-anchor="start" font-weight="700" fill="#172e43">专项请求</text>
+<text x="1364" y="750" font-size="24" text-anchor="start" font-weight="500" fill="#30495b">读图、原式或直接推理</text>
+<text x="1364" y="796" font-size="24" text-anchor="start" font-weight="650" fill="#27618e">本机读页 · 独立授权</text>
+</g>
+<g id="n13" data-node="13" tabindex="0" role="button" aria-label="展开绑定依据"><rect x="60" y="918" width="362" height="174" rx="20" fill="#e1eef9" stroke="#27618e" stroke-width="1.3" stroke-opacity=".38"/>
+<text x="80" y="967" font-size="26" text-anchor="start" font-weight="700" fill="#27618e">13</text>
+<text x="128" y="968" font-size="31" text-anchor="start" font-weight="700" fill="#172e43">绑定依据</text>
+<text x="80" y="1018" font-size="24" text-anchor="start" font-weight="500" fill="#30495b">保留结论，附原文与页链</text>
+<text x="80" y="1064" font-size="24" text-anchor="start" font-weight="650" fill="#27618e">引用编号 · 版本校验</text>
+</g>
+<g id="n14" data-node="14" tabindex="0" role="button" aria-label="展开网页交付"><rect x="488" y="918" width="362" height="174" rx="20" fill="#e1eef9" stroke="#27618e" stroke-width="1.3" stroke-opacity=".38"/>
+<text x="508" y="967" font-size="26" text-anchor="start" font-weight="700" fill="#27618e">14</text>
+<text x="556" y="968" font-size="31" text-anchor="start" font-weight="700" fill="#172e43">网页交付</text>
+<text x="508" y="1018" font-size="24" text-anchor="start" font-weight="500" fill="#30495b">显示解释、公式与原页</text>
+<text x="508" y="1064" font-size="24" text-anchor="start" font-weight="650" fill="#27618e">Dify · KaTeX</text>
+</g>
+<g id="n15" data-node="15" tabindex="0" role="button" aria-label="展开保存复习笔记"><rect x="916" y="918" width="362" height="174" rx="20" fill="#eae7fa" stroke="#52448b" stroke-width="1.3" stroke-opacity=".38"/>
+<text x="936" y="967" font-size="26" text-anchor="start" font-weight="700" fill="#52448b">15</text>
+<text x="984" y="968" font-size="31" text-anchor="start" font-weight="700" fill="#172e43">保存复习笔记</text>
+<text x="936" y="1018" font-size="24" text-anchor="start" font-weight="500" fill="#30495b">合格答复、问题和出处</text>
+<text x="936" y="1064" font-size="24" text-anchor="start" font-weight="650" fill="#52448b">Markdown · SQLite</text>
+</g>
+<g id="n16" data-node="16" tabindex="0" role="button" aria-label="展开换场复习"><rect x="1344" y="918" width="362" height="174" rx="20" fill="#eae7fa" stroke="#52448b" stroke-width="1.3" stroke-opacity=".38"/>
+<text x="1364" y="967" font-size="26" text-anchor="start" font-weight="700" fill="#52448b">16</text>
+<text x="1412" y="968" font-size="31" text-anchor="start" font-weight="700" fill="#172e43">换场复习</text>
+<text x="1364" y="1018" font-size="24" text-anchor="start" font-weight="500" fill="#30495b">按身份与资料版本找回</text>
+<text x="1364" y="1064" font-size="24" text-anchor="start" font-weight="650" fill="#52448b">问题向量 · 相似检索</text>
+</g>
+<path d="M60 1130 H1706" stroke="#cdd8df" stroke-width="2"/><text x="62" y="1177" font-size="26" text-anchor="start" font-weight="700" fill="#81553d">补查</text>
+<text x="62" y="1216" font-size="24" text-anchor="start" font-weight="500" fill="#42586d">只补缺少的证据，超出预算说明不足</text>
+<text x="640" y="1177" font-size="26" text-anchor="start" font-weight="700" fill="#81553d">改口</text>
+<text x="640" y="1216" font-size="24" text-anchor="start" font-weight="500" fill="#42586d">新条件替换旧条件，再按当前范围查证</text>
+<text x="1243" y="1177" font-size="26" text-anchor="start" font-weight="700" fill="#81553d">复习</text>
+<text x="1243" y="1216" font-size="24" text-anchor="start" font-weight="500" fill="#42586d">暂停或恢复推荐，笔记不替代原文</text>
+</g></svg></figure>
+<small>虚线表示有条件的反馈。只在当前范围和预算内补证。右侧的复习入口不能替代新问题所需的资料。</small>
+<h2>一　资料和提问怎样汇合</h2><section style="--bar:#a1c5de"><details id="step1"><summary>01　导入与解析<span>文件 → 原件与内容块</span></summary><div><p>长期资料支持 PDF、DOCX、Markdown 和 CSV。PDF 读取原页，Word 和 Markdown 解析结构并生成候选视图。缺图的文件暂停入库，补好后重新提交。删除需确认具体版本，旧链接失效，其他版本仍可用。</p><p><strong>MinerU · 结构解析</strong></p><a href="../../src/localmm_rag/corpus_v2.py"><code>corpus_v2.py</code></a><br><code>build_corpus</code></div></details><details id="step2"><summary>02　建立本机索引<span>内容块 → 可检索片段</span></summary><div><p>分块后记录来源标识、段落和页面关系。BGE-M3 把内容转为向量，便于找到措辞不同的相关段落。资料未就绪时不加入可选范围。</p><p><strong>分块 · BGE-M3</strong></p><a href="../../src/localmm_rag/indexing.py"><code>indexing.py</code></a><br><code>embedding_index.py</code></div></details><details id="step3"><summary>03　选范围并提问<span>页面输入 → 本轮范围</span></summary><div><p>从网页选择一份或多份资料，确认本轮是否允许联网。网页核对已配对账号并申请一次提问许可。Dify 把问题经工作流送到本机服务，校验通过后处理。后端核对版本，临时 PDF、DOCX 和 Markdown 限本场使用。</p><p><strong>Dify · Python</strong></p><a href="../../src/localmm_rag/server.py"><code>server.py</code></a><br><code>parse_chat_envelope</code></div></details><details id="step4"><summary>04　理解本轮任务<span>本轮问题 → 检索词与限制</span></summary><div><p>从本场已完成消息里消解指代，区分讲解、检查步骤、提示和练习。改题时只保留同一题仍有效的学生条件。需要旧图时请重新附加，单独复习也可从笔记找入口。</p><p><strong>上下文解析 · 题设提取</strong></p><a href="../../src/localmm_rag/study_task.py"><code>study_task.py</code></a><br><code>plan_turn · lesson_givens.carry</code></div></details></section>
+<h2>二　怎样找原文，什么时候需要帮助</h2><section style="--bar:#85b9a6"><details id="step5"><summary>05　分书双路检索<span>检索词 → 分书候选</span></summary><div><p>每份资料各按关键词与向量相似度取候选。前者善于保留专有名词、符号与精确表述，后者能找口语改写。保留分书排名和片段来源。</p><p><strong>BM25 · BGE-M3</strong></p><a href="../../src/localmm_rag/retrieval.py"><code>retrieval.py</code></a><br><code>RetrievalIndex.search</code></div></details><details id="step6"><summary>06　重排与补证<span>候选 → 编号证据</span></summary><div><p>对同一片段去重，用 0.6B 重排模型比较问题与各段。多书选材兼顾不同出处，再补关联引用、条件和相邻说明。应按共同结论、独有补充和适用范围阅读。有限候选可能漏项。</p><p><strong>Qwen3-Reranker</strong></p><a href="../../src/localmm_rag/engine.py"><code>engine.py</code></a><br><code>RagEngine.retrieve · rank</code></div></details><details id="step7"><summary>07　本机起草<span>编号证据 → 本地初稿</span></summary><div><p>普通文字请求在本机根据材料回答，保留本次引用编号。要求提示时限制解答范围。能直接从来源确认的定义或部分计算还可由规则处理。专项图像或直接推理按许可分流。</p><p><strong>Qwen3.5-9B · Ollama</strong></p><a href="../../src/localmm_rag/generation.py"><code>generation.py</code></a><br><code>LocalGenerator.generate</code></div></details><details id="step8"><summary>08　判断本地稿风险<span>本地初稿 → 分工决定</span></summary><div><p>自动检查原文支持、数值单位、方向、比较对象、否定和问题覆盖。它没有一个能代表真实正确率的置信分数。触发风险时检查能否补证或在获准后请求独立回答。</p><p><strong>证据匹配 · 规则判断</strong></p><a href="../../src/localmm_rag/source_support.py"><code>source_support.py</code></a><br><code>assess_support · local_source_gaps</code></div></details></section>
+<h2>三　四种处理方式</h2><section style="--bar:#dcb783"><details id="step9"><summary>09　依据够用<span>可信的本地稿 → 答复</span></summary><div><p>本轮证据能支撑回答，且没有需要转交的问题，直接使用本地结果。用户仍可打开原文检查。规则会漏掉个别错误。</p><p><strong>本机交付</strong></p><a href="../../src/localmm_rag/local_answer.py"><code>local_answer.py</code></a><br><code>RagEngine._chat</code></div></details><details id="step10"><summary>10　有疑点且获准<span>问题与摘录 → 在线定稿</span></summary><div><p>先按已选资料挑出有限原文，必要时列明学生给出的同题条件。受限通道不带 Qwen 初稿、历史回答、笔记或原图。Codex 独立撰写最终答案，本机负责格式、链接和原文显示。</p><p><strong>Codex CLI 定稿</strong></p><a href="../../src/localmm_rag/source_review.py"><code>source_review.py</code></a><br><code>run_source_review · deliver_codex_final</code></div></details><details id="step11"><summary>11　缺证或调用受限<span>限制 → 可确认范围</span></summary><div><p>证据缺失时先区分少题设、少原页、缺清晰附件，或来源没有支持。未授权、超时或异常后可留下待核内容，禁止说已验图。取消后未确认退出时防止重复任务。</p><p><strong>权限 · 时间与故障处理</strong></p><a href="../../src/localmm_rag/degraded_answer.py"><code>degraded_answer.py</code></a><br><code>cancellation.py · request_progress.py</code></div></details><details id="step12"><summary>12　专项请求<span>图页或推理请求 → 专项回答</span></summary><div><p>能从本机图页和邻文完成的任务先利用本机材料。另有单独配置的在线视觉路径，需模型和权限支持，用户附件与书中原页分别记录。公开网页查证另设开关。受限文字模式不发图。</p><p><strong>本机读页 · 独立授权</strong></p><a href="../../src/localmm_rag/vision.py"><code>vision.py</code></a><br><code>reasoning_routing.py · public_chat.py</code></div></details></section>
+<h2>四　从最终回答回到下一次复习</h2><section style="--bar:#b9b0df"><details id="step13"><summary>13　绑定依据<span>答复 → 正文和来源</span></summary><div><p>按回答顺序绑定原文片段、页和版本。受限文字复核不会由本地规则再评判 Codex 的语义。引文无法定位就标明缺口，格式损坏可能使答案无法交付。</p><p><strong>引用编号 · 版本校验</strong></p><a href="../../src/localmm_rag/engine.py"><code>engine.py</code></a><br><code>_source_line · source_quote_blocks</code></div></details><details id="step14"><summary>14　网页交付<span>正文和来源 → 可核对的回答</span></summary><div><p>最终结果覆盖待核草稿。点击来源打开版本对应的原件或 PDF 页。PDF 文件页序、印刷页和转换候选页各有含义。展示相关图表不代表本次已识别图中每一项。</p><p><strong>Dify · KaTeX</strong></p><a href="../../src/localmm_rag/supplements.py"><code>supplements.py</code></a><br><code>build_supplements</code></div></details><details id="step15"><summary>15　保存复习笔记<span>合格回答 → 可修订的草稿</span></summary><div><p>符合条件的教材问答自动留下带出处的复习草稿。未核实的回答、临时资料等不自动跨场保存。可查看、下载、标错、撤回或恢复推荐。为了保留条件，当前使用完整正文，生成式精简默认关闭。</p><p><strong>Markdown · SQLite</strong></p><a href="../../src/localmm_rag/learning_notes.py"><code>learning_notes.py</code></a><br><code>note_reviews.py</code></div></details><details id="step16"><summary>16　换场复习<span>新问题 → 复习入口</span></summary><div><p>新会话用近义问法找回相关笔记。检查身份、所选版本和纠错状态。旧卡片只帮助找回学习进度，当前问题仍按所选资料重新取证。没有自动带回上次的附件。</p><p><strong>问题向量 · 相似检索</strong></p><a href="../../src/localmm_rag/note_search.py"><code>note_search.py</code></a><br><code>personal_navigation · related_markdown</code></div></details></section>
+<h2 id="extra">三种反馈各自能改什么</h2><section style="--bar:#d8b28e">
+<details open><summary>原文不全</summary><div>先回到同一资料的定义、插图说明或相邻段落。多书同题时分开看各自的适用范围和独有条件。仍缺依据要明确指出，不能把检索不到写成全书没有。</div></details>
+<details open><summary>学生更改了题设</summary><div>本地检查哪些对象仍有效，学生后来的修正优先。必要题设可以在本轮核对。历史回答不作为正确答案传给独立文字复核。</div></details>
+<details open><summary>复习时发现旧答有误</summary><div>标记有误后暂停推荐。撤回推荐也会让同一问题的草稿退出自动推荐，历史记录仍保留。核对后可填说明恢复推荐。新问题重新取证。操作更新的是笔记状态，不会训练模型。</div></details></section>
+<footer><a href="#top">回到主图 ↑</a>　 <a href="../START_HERE.md">使用指南</a>　 <a href="../DEVELOPMENT.md">函数地图</a>　 <a href="workflow.svg">早期横版布局</a></footer>
+</main><script>
+const $=id=>document.getElementById(id)
+for(const n of document.querySelectorAll('[data-node]')){
+ function show(){const id='step'+n.dataset.node,d=$(id);d.open=true;location.hash=id;d.querySelector('summary').focus({preventScroll:true});d.scrollIntoView({block:'center'})}
+ n.onclick=show;n.onkeydown=e=>{if([' ','Enter'].includes(e.key)){e.preventDefault();show()}}
+}
+$('wide').onclick=function(){this.setAttribute('aria-pressed',document.querySelector('figure').classList.toggle('large'))}
+for(const k of ['open','close'])$(k).onclick=()=>document.querySelectorAll('details').forEach(d=>d.open=k==='open')
+function openHash(){const d=$(location.hash.slice(1));if(d?.tagName==='DETAILS')d.open=true}addEventListener('hashchange',openHash);openHash()
+</script></html>

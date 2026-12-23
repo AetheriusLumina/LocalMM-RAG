@@ -1,0 +1,46 @@
+[
+  {
+    "name": "scan1.png",
+    "sha256": "400e1993e434f5ce3f0e989c14bf517b78327e59fe44cb7e4799371e34c32010",
+    "used": [
+      "W32-1"
+    ]
+  },
+  {
+    "name": "scan2.png",
+    "sha256": "ee42cc3a1ad72145bd619dc849c19baeb4abe7545c6c4487168010bad001dadd",
+    "used": [
+      "W32-2",
+      "W32-3"
+    ]
+  },
+  {
+    "name": "scan3.png",
+    "sha256": "a0cb49dc73e611520f61a458916f8f9949306b0a0f5d9b9d07641a149eaf6fbb",
+    "used": [
+      "W32-4"
+    ]
+  },
+  {
+    "name": "scan4.png",
+    "sha256": "f31352c799a2c675b1064ea56db39f30f5640ceac759231892c778db7f1fa96a",
+    "used": [
+      "W33-2"
+    ]
+  },
+  {
+    "name": "scan5.png",
+    "sha256": "5959cab1eeabf4d874909fe5b7cc00d171cc6977b02ed6686e58e0fd8ac90eb9",
+    "used": [
+      "W33-3"
+    ]
+  },
+  {
+    "name": "clip.md",
+    "sha256": "0c2124109a7ae8aef21028b747fdda5842c4cbba2d9862e6ba84db8a2c467f4d",
+    "used": [
+      "W37-2",
+      "W37-3"
+    ]
+  }
+]

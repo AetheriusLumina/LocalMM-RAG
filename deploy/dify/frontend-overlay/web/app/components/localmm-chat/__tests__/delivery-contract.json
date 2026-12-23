@@ -1,0 +1,81 @@
+[
+  {
+    "name": "answered",
+    "body": {
+      "status": "answered",
+      "answer": "教材解释[E1]。\n\n来源（PDF页序，非印刷页码）：\n来源链接"
+    },
+    "http_status": 200,
+    "decoded": "教材解释[E1]。\n\n来源（PDF页序，非印刷页码）：\n来源链接\n\n<!-- localmm-delivery:v1:answered -->",
+    "context_answer": "教材解释[E1]。"
+  },
+  {
+    "name": "partial explanation with navigation",
+    "body": {
+      "status": "partial",
+      "answer": "能确定冷空气前进，但图上风速尚未辨清。\n\n候选原页（仅供继续核查，不代表已经支持问题中的判断）：\n待核查链接"
+    },
+    "http_status": 200,
+    "decoded": "能确定冷空气前进，但图上风速尚未辨清。\n\n候选原页（仅供继续核查，不代表已经支持问题中的判断）：\n待核查链接\n\n<!-- localmm-delivery:v1:partial -->",
+    "context_answer": "能确定冷空气前进，但图上风速尚未辨清。"
+  },
+  {
+    "name": "backend error inside successful workflow",
+    "body": { "status": "error", "answer": "本轮处理失败。" },
+    "http_status": 200,
+    "decoded": "本轮处理失败。\n\n<!-- localmm-delivery:v1:error -->",
+    "context_answer": null
+  },
+  {
+    "name": "insufficient navigation",
+    "body": {
+      "status": "insufficient",
+      "answer": "尚未核实。\n\n候选原页（仅供继续核查，不代表已经支持问题中的判断）：\n待核查链接"
+    },
+    "http_status": 200,
+    "decoded": "尚未核实。\n\n候选原页（仅供继续核查，不代表已经支持问题中的判断）：\n待核查链接\n\n<!-- localmm-delivery:v1:insufficient -->",
+    "context_answer": null
+  },
+  {
+    "name": "clarification",
+    "body": { "status": "clarify", "answer": "请明确是哪幅图？" },
+    "http_status": 200,
+    "decoded": "请明确是哪幅图？\n\n<!-- localmm-delivery:v1:clarify -->",
+    "context_answer": null
+  },
+  {
+    "name": "legacy response without status",
+    "body": { "answer": "旧版教材解释。" },
+    "http_status": 200,
+    "decoded": "旧版教材解释。\n\n<!-- localmm-delivery:v1:answered -->",
+    "context_answer": "旧版教材解释。"
+  },
+  {
+    "name": "http error",
+    "body": { "answer": "代理错误" },
+    "http_status": 502,
+    "decoded": "本地知识库服务暂不可用，请稍后重试。\n\n<!-- localmm-delivery:v1:error -->",
+    "context_answer": null
+  },
+  {
+    "name": "empty answer",
+    "body": { "status": "answered", "answer": " " },
+    "http_status": 200,
+    "decoded": "回答未通过核验，本次没有生成可靠的教材答案。\n\n<!-- localmm-delivery:v1:error -->",
+    "context_answer": null
+  },
+  {
+    "name": "cancelled is never conversational evidence",
+    "body": { "status": "cancelled", "answer": "本次回答已取消。" },
+    "http_status": 200,
+    "decoded": "本次回答已取消。\n\n<!-- localmm-delivery:v1:cancelled -->",
+    "context_answer": null
+  },
+  {
+    "name": "unknown explicit status",
+    "body": { "status": "unexpected", "answer": "未识别交付状态" },
+    "http_status": 200,
+    "decoded": "回答未通过核验，本次没有生成可靠的教材答案。\n\n<!-- localmm-delivery:v1:error -->",
+    "context_answer": null
+  }
+]

@@ -1,0 +1,19 @@
+# Add to the user's existing Dify compose; replace the app ID after importing DSL.
+# Build this local tag from the isolated source overlay first.
+services:
+  web:
+    image: localmm/dify-web:local
+    volumes:
+      - type: bind
+        source: ${LOCALMM_OPERATOR_FILE:?Set the absolute path to your private operator.json}
+        target: /run/localmm/operator.json
+        read_only: true
+        bind:
+          create_host_path: false
+    environment:
+      NEXT_PUBLIC_ENABLE_SINGLE_DOLLAR_LATEX: "true"
+      LOCALMM_ACCESS_FILE: /run/localmm/operator.json
+      LOCALMM_BACKEND_URL: http://host.docker.internal:8770
+      LOCALMM_APP_ID: REPLACE_WITH_YOUR_DIFY_APP_ID
+      SERVER_CONSOLE_API_URL: http://api:5001
+      EXPERIMENTAL_ENABLE_VINEXT: "false"

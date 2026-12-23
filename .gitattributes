@@ -1,0 +1,5 @@
+# The build records fingerprints of the exact upstream and overlay bytes.
+# Preserve existing line endings across Windows and Linux checkouts.
+* -text
+*.png binary
+*.ico binary

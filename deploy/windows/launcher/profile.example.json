@@ -1,0 +1,45 @@
+{
+  "dockerContext": "desktop-linux",
+  "containers": [
+    "my-model-project-generation-1",
+    "my-model-project-embedding-1",
+    "localmm-v4-parser",
+    "my-dify-db_postgres-1",
+    "my-dify-redis-1",
+    "my-dify-weaviate-1",
+    "my-dify-sandbox-1",
+    "my-dify-local_sandbox-1",
+    "my-dify-ssrf_proxy-1",
+    "my-dify-agent_ssrf_proxy-1",
+    "my-dify-plugin_daemon-1",
+    "my-dify-agent_backend-1",
+    "my-dify-api-1",
+    "my-dify-api_websocket-1",
+    "my-dify-worker-1",
+    "my-dify-worker_beat-1",
+    "my-dify-web-1",
+    "my-dify-nginx-1"
+  ],
+  "backendScript": "../../dify/library-v4/start-backend.ps1",
+  "backendArguments": {
+    "ProjectPython": "C:/LocalMM/venv/Scripts/python.exe",
+    "DataRoot": "C:/LocalMM/data",
+    "RerankerPath": "C:/LocalMM/data/models/reranker/e61197ed45024b0ed8a2d74b80b4d909f1255473",
+    "EmbeddingApi": "http://127.0.0.1:12435",
+    "GenerationApi": "http://127.0.0.1:12436",
+    "MineruAnalysisContainer": "localmm-v4-parser",
+    "PandocRoot": "C:/LocalMM/tools/pandoc-3.13",
+    "LocalImageReading": true,
+    "StudyBookmarks": true,
+    "SerialOllamaCancelFence": false
+  },
+  "chatUrl": "http://127.0.0.1/localmm/chat",
+  "backendHealth": "http://127.0.0.1:8770/health",
+  "readyUrls": [
+    "http://127.0.0.1:12435/api/tags",
+    "http://127.0.0.1:12436/api/tags",
+    "http://127.0.0.1:8000/openapi.json",
+    "http://127.0.0.1/console/api/setup"
+  ],
+  "waitSeconds": 240
+}

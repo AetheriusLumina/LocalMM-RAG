@@ -1,0 +1,246 @@
+[
+  [
+    {
+      "id": "W02-1",
+      "ms": 90633,
+      "status": "partial",
+      "requested_model": "gpt-6.1-terra",
+      "effort": "low",
+      "actual_model": "gpt-6.1-terra",
+      "page_images": 1,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W19-1",
+      "ms": 30850,
+      "status": "partial",
+      "requested_model": "gpt-6.1-terra",
+      "effort": "low",
+      "actual_model": "gpt-6.1-terra",
+      "page_images": 0,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W19-2",
+      "ms": 25901,
+      "status": "insufficient",
+      "requested_model": "gpt-6.1-terra",
+      "effort": "low",
+      "actual_model": "gpt-6.1-terra",
+      "page_images": 0,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W19-3",
+      "ms": 24462,
+      "status": "insufficient",
+      "requested_model": "gpt-6.1-terra",
+      "effort": "low",
+      "actual_model": "gpt-6.1-terra",
+      "page_images": 0,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W19-4",
+      "ms": 79220,
+      "status": "answered",
+      "requested_model": "gpt-6.1-terra",
+      "effort": "low",
+      "actual_model": "gpt-6.1-terra",
+      "page_images": 2,
+      "observed": {
+        "complete_delivery": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W19-5",
+      "ms": 34480,
+      "status": "insufficient",
+      "requested_model": "gpt-6.1-terra",
+      "effort": "low",
+      "actual_model": "gpt-6.1-terra",
+      "page_images": 0,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W07-1",
+      "ms": 39249,
+      "status": "partial",
+      "requested_model": "gpt-6.1-terra",
+      "effort": "low",
+      "actual_model": "gpt-6.1-terra",
+      "page_images": 0,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W07-2",
+      "ms": 47462,
+      "status": "partial",
+      "requested_model": "gpt-6.1-terra",
+      "effort": "low",
+      "actual_model": "gpt-6.1-terra",
+      "page_images": 0,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    }
+  ],
+  [
+    {
+      "id": "W02-1",
+      "ms": 132527,
+      "status": "answered",
+      "requested_model": "gpt-6.1-terra",
+      "effort": "low",
+      "actual_model": "gpt-6.1-terra",
+      "page_images": 2,
+      "observed": {
+        "complete_delivery": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W19-1",
+      "ms": 44807,
+      "status": "partial",
+      "requested_model": "gpt-6.1-terra",
+      "effort": "low",
+      "actual_model": "gpt-6.1-terra",
+      "page_images": 0,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W19-2",
+      "ms": 22572,
+      "status": "insufficient",
+      "requested_model": "gpt-6.1-terra",
+      "effort": "low",
+      "actual_model": "gpt-6.1-terra",
+      "page_images": 0,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W19-3",
+      "ms": 25192,
+      "status": "insufficient",
+      "requested_model": "gpt-6.1-terra",
+      "effort": "low",
+      "actual_model": "gpt-6.1-terra",
+      "page_images": 0,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W19-4",
+      "ms": 57242,
+      "status": "answered",
+      "requested_model": "gpt-6.1-terra",
+      "effort": "low",
+      "actual_model": "gpt-6.1-terra",
+      "page_images": 2,
+      "observed": {
+        "complete_delivery": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W19-5",
+      "ms": 29368,
+      "status": "insufficient",
+      "requested_model": "gpt-6.1-terra",
+      "effort": "low",
+      "actual_model": "gpt-6.1-terra",
+      "page_images": 0,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W07-1",
+      "ms": 41019,
+      "status": "partial",
+      "requested_model": "gpt-6.1-terra",
+      "effort": "low",
+      "actual_model": "gpt-6.1-terra",
+      "page_images": 0,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "W07-2",
+      "ms": 45552,
+      "status": "partial",
+      "requested_model": "gpt-6.1-terra",
+      "effort": "low",
+      "actual_model": "gpt-6.1-terra",
+      "page_images": 0,
+      "observed": {
+        "complete_delivery": [
+          0,
+          1
+        ]
+      }
+    }
+  ]
+]

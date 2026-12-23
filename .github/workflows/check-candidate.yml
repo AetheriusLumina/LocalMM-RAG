@@ -1,0 +1,69 @@
+name: Source candidate checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+          architecture: x64
+      - name: Export and verify the candidate
+        shell: pwsh
+        run: |
+          python -I -B tools/release/build_candidate.py --output "$env:RUNNER_TEMP/candidate"
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          python -I -B tools/release/build_candidate.py --verify "$env:RUNNER_TEMP/candidate"
+      - name: Check the weather study questions and syllabus
+        shell: pwsh
+        run: python -I -B -X utf8 "$env:RUNNER_TEMP/candidate/benchmarks/learner-v1/check.py"
+      - name: Install the locked environment
+        shell: pwsh
+        run: |
+          Set-Location "$env:RUNNER_TEMP/candidate"
+          python -I -B src/localmm_rag/environment_setup.py --env "$env:RUNNER_TEMP/venv" --cache "$env:RUNNER_TEMP/cache"
+      - name: Check the Windows shortcut and launcher
+        shell: pwsh
+        run: |
+          & "$env:RUNNER_TEMP/candidate/tests/windows/launcher-smoke.ps1"
+      - name: Backend contracts from the exported tree
+        shell: pwsh
+        run: |
+          Set-Location "$env:RUNNER_TEMP/candidate"
+          foreach ($kind in 'API','BOOK','ING','NAV','STORE','TEMP') {
+            [Environment]::SetEnvironmentVariable("LOCALMM_${kind}_TEST_ARTIFACTS", "$env:RUNNER_TEMP/$kind", "Process")
+          }
+          & "$env:RUNNER_TEMP/venv/Scripts/python.exe" -I -B -m unittest discover -s tests -v
+  process-supervisor:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - run: python -I -B -m unittest discover -s tests -p test_linux_supervisor.py -v
+      - run: python -I -B -m unittest discover -s tests -p test_source_transport.py -v
+  frontend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: project
+      - uses: actions/checkout@v4
+        with:
+          repository: langgenius/dify
+          ref: 8387590ace4a094de812b7847fc6a4c3a27cd52b
+          path: dify
+      - name: Apply the project overlay and use the upstream lockfile
+        run: |
+          cp -a project/deploy/dify/frontend-overlay/web/. dify/web/
+          docker run --rm --user 0 --entrypoint sh -v "$PWD/dify:/workspace" -w /workspace langgenius/dify-web:1.17.1 -ec 'corepack pnpm install --prod=false --frozen-lockfile'
+      - name: Run chat, rendering and composer regression tests
+        run: |
+          docker run --rm --user 0 --entrypoint sh -e NODE_ENV=test -v "$PWD/dify:/workspace" -w /workspace/web langgenius/dify-web:1.17.1 -ec '/workspace/node_modules/.bin/vp test run --project unit --maxWorkers=2 app/components/localmm-chat app/components/base/chat/chat/__tests__ app/components/base/chat/chat/chat-input-area/__tests__ app/components/base/chat/chat/answer/__tests__ app/components/base/markdown/__tests__/streamdown-wrapper.spec.tsx'
+      - name: Build the production frontend
+        run: |
+          docker run --rm --user 0 --entrypoint sh -e NODE_ENV=production -e NEXT_TELEMETRY_DISABLED=1 -e NODE_OPTIONS=--max-old-space-size=6144 -v "$PWD/dify:/workspace" -w /workspace/web langgenius/dify-web:1.17.1 -ec 'node_modules/.bin/next build'

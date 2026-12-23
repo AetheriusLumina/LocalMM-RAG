@@ -1,0 +1,49 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+!.env.template
+*.key
+*.pem
+operator.json
+profile.local.json
+launcher-logs/
+*.lnk
+
+# Python environments and caches
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local-only data, models, and runtimes
+/local-data/
+/models/
+/runtime/
+/workspace/
+
+# Logs and editor files
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Development evidence stays local. Curated summaries live in benchmarks/release.
+/benchmarks/archive/
+/benchmarks/experiments/*
+!/benchmarks/experiments/CLEAN-20261112-001/
+/benchmarks/experiments/CLEAN-20261112-001/*
+!/benchmarks/experiments/CLEAN-20261112-001/README.md
+/docs/evidence/
+/docs/progress/README_ARCHIVE_2026-11-08.md
+
+# Authored CPU-test scratch, never export runtime originals
+.test-artifacts/
+
+# Private hash-locked rebuild environments and caches
+/.local/

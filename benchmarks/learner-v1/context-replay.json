@@ -1,0 +1,1345 @@
+[
+  [
+    {
+      "id": "W21-2",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W21-3",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W21-4",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W21-5",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W22-2",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W22-3",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W22-4",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W22-5",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    }
+  ],
+  [
+    {
+      "id": "W21-2",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W21-3",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W21-4",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W21-5",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W22-2",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W22-3",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W22-4",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W22-5",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    }
+  ],
+  [
+    {
+      "id": "W21-2",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W21-3",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W21-4",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W21-5",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W22-2",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W22-3",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W22-4",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W22-5",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    }
+  ],
+  [
+    {
+      "id": "W03-2",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W03-3",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W03-4",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W03-5",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W06-2",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W06-3",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W06-4",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W06-5",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W08-2",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W08-3",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W08-4",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W08-5",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    }
+  ],
+  [
+    {
+      "id": "W11-2",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W11-3",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W11-4",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W11-5",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    }
+  ],
+  [
+    {
+      "id": "W01-2",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W01-3",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W01-4",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W01-5",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W04-2",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W04-3",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W04-4",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W04-5",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W05-2",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W05-3",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W05-4",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W05-5",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W09-2",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W09-3",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W09-4",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W09-5",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    }
+  ],
+  [
+    {
+      "id": "W10-2",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W10-3",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W10-4",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W10-5",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W12-2",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W12-3",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W12-4",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W12-5",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W13-2",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W13-3",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W13-4",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W13-5",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W14-2",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W14-3",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W14-4",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W14-5",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    }
+  ],
+  [
+    {
+      "id": "W15-2",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W15-3",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W15-4",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W15-5",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W16-2",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W16-3",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W16-4",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W16-5",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W17-2",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W17-3",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W17-4",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W17-5",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W18-2",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W18-3",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W18-4",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W18-5",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W20-2",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W20-3",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W20-4",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W20-5",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    }
+  ],
+  [
+    {
+      "id": "W23-2",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W23-3",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W23-4",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W23-5",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W24-2",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W24-3",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W24-4",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W24-5",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W25-2",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W25-3",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W25-4",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W25-5",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    }
+  ],
+  [
+    {
+      "id": "W26-2",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W26-3",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W26-4",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W26-5",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W28-2",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W28-3",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W28-4",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W28-5",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W30-2",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W30-3",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W30-4",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W30-5",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    }
+  ],
+  [
+    {
+      "id": "W34-2",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W34-3",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W34-4",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W34-5",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W35-2",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W35-3",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W35-4",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W35-5",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W36-2",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W36-3",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W36-4",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W36-5",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    }
+  ],
+  [
+    {
+      "id": "W39-2",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W39-3",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W39-4",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W39-5",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W40-2",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W40-3",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W40-4",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W40-5",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    }
+  ],
+  [],
+  [
+    {
+      "id": "W31-2",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W31-3",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W31-4",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W31-5",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    }
+  ],
+  [
+    {
+      "id": "W21-2",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W21-3",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W21-4",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W21-5",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W09-2",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W09-3",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W09-4",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W09-5",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W30-2",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W30-3",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W30-4",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W30-5",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W31-2",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W31-3",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W31-4",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W31-5",
+      "empty_sent": true,
+      "empty_previous": true,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    }
+  ],
+  [
+    {
+      "id": "W21-2",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W21-3",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W21-4",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W21-5",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W09-2",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W09-3",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    },
+    {
+      "id": "W09-4",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": false,
+      "question_only": null
+    },
+    {
+      "id": "W09-5",
+      "empty_sent": false,
+      "empty_previous": false,
+      "empty_candidate": false,
+      "after_clarification_or_insufficient": true,
+      "question_only": true
+    }
+  ]
+]
