@@ -262,10 +262,10 @@ LocalMM-RAG/
 │   └── windows/                      模型准备、launcher 快捷启动
 ├── requirements/                     版本表、依赖锁定文件
 ├── tools/                            资料检查、账号配对
-│   ├── adapters/ · providers/         连接本机解析器
-│   ├── offline/                       独立分批解析、分块、检索对比
-│   ├── browser/                       真实网页检查
-│   └── release/ · tests/              公开文件核验、网页生成和辅助测试
+│   ├── adapters/ · providers/        连接本机解析器
+│   ├── offline/                      独立分批解析、分块、检索对比
+│   ├── browser/                      真实网页检查
+│   └── release/ · tests/             公开文件核验、网页生成和辅助测试
 ├── tests/                            后端功能与错误处理检查
 ├── benchmarks/
 │   ├── learner-v1/                   教学题库、指标、工程结果和开发过程
